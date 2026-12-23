@@ -41,7 +41,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="css/style.css?v=28" />
+  <link rel="stylesheet" href="css/style.css?v=29" />
 
   <!-- Anti-FOUC Theme Init & Reset de Scroll no Topo -->
   <script>
@@ -134,7 +134,7 @@
           <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Currículo (PDF)
         </a>
         <a href="#projetos" id="btn-projetos" class="btn btn--primary">
-          <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Explorar Projetos (14)
+          <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Explorar Projetos (13)
         </a>
         <a href="#contato" id="btn-contato" class="btn btn--outline">
           <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Vamos Conversar
@@ -163,7 +163,7 @@
       <!-- Métricas Executivas de Impacto -->
       <div class="hero-stats" data-reveal>
         <div class="hero-stat-card">
-          <span class="hero-stat-num" data-count="14">14</span>
+          <span class="hero-stat-num" data-count="13">13</span>
           <span class="hero-stat-label">Projetos Construídos</span>
         </div>
         <div class="hero-stat-card">
@@ -824,17 +824,17 @@
 
       <!-- Abas de Filtros de Categoria -->
       <div class="filter-tabs" data-reveal role="tablist" aria-label="Filtrar projetos por categoria">
-        <button class="filter-btn active" data-filter="all">Todos <span class="filter-count">14</span></button>
+        <button class="filter-btn active" data-filter="all">Todos <span class="filter-count">13</span></button>
         <button class="filter-btn" data-filter="web">Web Applications <span class="filter-count">9</span></button>
         <button class="filter-btn" data-filter="qa">QA & Automação <span class="filter-count">1</span></button>
         <button class="filter-btn" data-filter="desktop">Desktop & Mídia <span class="filter-count">1</span></button>
-        <button class="filter-btn" data-filter="infra">Infra & Hardening <span class="filter-count">5</span></button>
+        <button class="filter-btn" data-filter="infra">Infra & Hardening <span class="filter-count">4</span></button>
       </div>
 
       <div class="projects-grid" id="projects-grid">
 
-        <!-- 1. SUÍTE DE FERRAMENTAS WEB (Corporativo / Hub Operacional - 2 Colunas) -->
-        <article class="project-card project-card--featured" data-category="web infra" data-reveal>
+        <!-- 1. SUÍTE DE FERRAMENTAS WEB (Corporativo / Largura Total - 3 Colunas) -->
+        <article class="project-card project-card--featured project-card--full" data-category="web infra" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--corp">Ferramenta Corporativa</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
@@ -871,8 +871,43 @@
           </div>
         </article>
 
-        <!-- 2. OTIMIZADOR WINDOWS (Infra / Hardening) -->
-        <article class="project-card" data-category="infra" data-reveal>
+        <!-- 2. ECOSSISTEMA INTERNO ACTUM (Parceria / Largura Total - 3 Colunas) -->
+        <article class="project-card project-card--featured project-card--full" data-category="web infra" data-reveal>
+          <div class="card-top-meta">
+            <span class="badge-cat badge-cat--corp">Plataforma Corporativa · Parceria</span>
+            <span class="badge-status"><i class="fa-solid fa-lock"></i> Interno (Parceria)</span>
+          </div>
+          <h3 class="project-title">Ecossistema Interno Actum (4 Sistemas Integrados)</h3>
+          <p class="project-subtitle">Intranet, Gestão de TI (incluindo Controle de Selos), Processos e Financeiro · Infraestrutura, HTTPS & GPO</p>
+          <div class="project-desc">
+            <p>
+              Família de sistemas web corporativos (<strong>Next.js 16 + Prisma + PostgreSQL</strong>) <strong>idealizada originalmente pelo meu supervisor de TI e desenvolvida em parceria</strong>, reunindo quatro frentes integradas em produção: <strong>Actum HOME</strong> (intranet, mural, calendário e avisos com ciência obrigatória), <strong>Actum TI</strong> (chamados, demandas, cofre de credenciais <code>AES-256-GCM</code>, <strong>controle de selos eletrônicos XML/MAS integrado e evoluído</strong>, monitoramento de backups Uranium/Hyper-V e saúde RAID/SMTP), <strong>Actum PRO</strong> (processos RGI & Notas, certificados digitais e motor Python embutido de documentos) e <strong>Actum FNC</strong> (fechamento de caixa e tesouraria).
+            </p>
+            <p>
+              Minha atuação concentra-se na arquitetura de infraestrutura, segurança e sustentação contínua em produção: configuração de <strong>DNS interno</strong>, proxy reverso <strong>Nginx com HTTPS (certificado SAN próprio e HSTS)</strong> e <strong>GPO no Active Directory</strong> distribuindo a CA raiz confiável; padronização de serviços Windows via <strong>NSSM</strong> (incluindo o motor Python embutido 100% desacoplado), scripts PowerShell de atualização/instalação e backup automático PostgreSQL, monitoramento <strong>RAID (iDRAC/Intel RST), Hyper-V, Uranium Backup (RPO por perfil)</strong>, alertas SMTP, sessões e validação de proxy loopback e pipelines CI com <code>gitleaks</code> nos 4 repositórios.
+            </p>
+          </div>
+          <div class="project-tags">
+            <span class="tag--highlight">Next.js 16 & PostgreSQL</span>
+            <span class="tag--highlight">Nginx HTTPS & GPO CA</span>
+            <span>DNS Interno & NSSM</span>
+            <span>Controle de Selos (XML/MAS)</span>
+            <span>Motor Python Embutido</span>
+            <span>Hyper-V & RAID (iDRAC)</span>
+            <span>Uranium Backup & RPO</span>
+            <span>Cofre AES-256-GCM</span>
+            <span>CI/CD & Gitleaks</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn--outline btn-cert"
+              data-gallery="imgs/projetos/actum/actum1.png,imgs/projetos/actum/actum2.png,imgs/projetos/actum/actum3.png,imgs/projetos/actum/actum4.png,imgs/projetos/actum/actum5.png,imgs/projetos/actum/actum6.png">
+              <i class="fa-solid fa-images"></i> Visualize Imagens de Demonstração (Dados Fictícios / Censurados)
+            </button>
+          </div>
+        </article>
+
+        <!-- 3. OTIMIZADOR WINDOWS (Infra / Hardening - 2 Colunas) -->
+        <article class="project-card project-card--featured" data-category="infra" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--desktop">Infra & Hardening</span>
             <span class="badge-status"><i class="fa-solid fa-box-archive"></i> Open Source</span>
@@ -903,63 +938,6 @@
               class="btn btn--outline">
               <i class="fa-brands fa-github"></i> GitHub
             </a>
-          </div>
-        </article>
-
-        <!-- 3. CONTROLE DE SELOS ELETRÔNICOS (Infra / Sistema Crítico) -->
-        <article class="project-card" data-category="web infra" data-reveal>
-          <div class="card-top-meta">
-            <span class="badge-cat badge-cat--corp">Ferramenta Corporativa</span>
-            <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
-          </div>
-          <h3 class="project-title">Controle de Selos Eletrônicos</h3>
-          <p class="project-subtitle">Sistema Crítico Multiplataforma para Estoque, Alocação e Auditoria</p>
-          <p class="project-desc">
-            Aplicação web multiplataforma (<strong>FastAPI + PostgreSQL 16</strong> atrás de proxy <strong>Caddy HTTPS</strong>)
-            criada para substituir planilha operacional crítica de controle de selos da CGJ-RJ. Realiza leitura estritamente
-            <strong>somente leitura (CIFS <code>ro</code>)</strong> de arquivos XML (<code>defusedxml</code>) com descarte de dados
-            pessoais na entrada (<strong>LGPD</strong>), alocação atômica FIFO sem sobreposição (<code>EXCLUDE USING gist</code>),
-            busca/CRM por funcionário, trilha de auditoria imutável e rotina de <strong>backup 3-2-1 criptografado (AES-256-GCM)</strong>
-            com checagem no <code>/health</code>.
-          </p>
-          <div class="project-tags">
-            <span class="tag--highlight">FastAPI & PostgreSQL 16</span>
-            <span class="tag--highlight">Caddy HTTPS & CIFS ro</span>
-            <span>XML / LGPD (defusedxml)</span>
-            <span>Backup 3-2-1 AES-256-GCM</span>
-            <span>Auditoria Imutável</span>
-          </div>
-          <div class="card-actions">
-            <button class="btn btn--outline btn-cert"
-              data-gallery="imgs/projetos/controle-de-selos/selos1.png,imgs/projetos/controle-de-selos/selos2.png,imgs/projetos/controle-de-selos/selos3.png,imgs/projetos/controle-de-selos/selos4.png">
-              <i class="fa-solid fa-images"></i> Imagens de Demonstração
-            </button>
-          </div>
-        </article>
-
-        <!-- 4. ECOSSISTEMA ACTUM (Parceria / Infraestrutura) -->
-        <article class="project-card" data-category="infra" data-reveal>
-          <div class="card-top-meta">
-            <span class="badge-cat badge-cat--corp">Infra & Parceria</span>
-            <span class="badge-status"><i class="fa-solid fa-lock"></i> Interno (Parceria)</span>
-          </div>
-          <h3 class="project-title">Ecossistema Interno Actum</h3>
-          <p class="project-subtitle">Infraestrutura, HTTPS/GPO & Sustentação em Parceria com a Supervisão de TI</p>
-          <p class="project-desc">
-            Família de sistemas corporativos internos <strong>idealizada originalmente pelo meu supervisor de TI e desenvolvida em
-            parceria</strong>. Atuo na infraestrutura de produção, hardening e sustentação técnica: implantação de <strong>DNS interno</strong>,
-            proxy reverso <strong>Nginx com HTTPS (certificado SAN e HSTS)</strong> e <strong>GPO no Active Directory</strong> para
-            distribuição da CA raiz confiável; padronização de serviços Windows via <strong>NSSM</strong> (incluindo motor Python
-            embutido de documentos), scripts PowerShell de deploy/backup PostgreSQL, monitoramento <strong>RAID (iDRAC/Intel RST),
-            Hyper-V, Uranium Backup (RPO por perfil)</strong>, alertas SMTP e pipelines CI com <code>gitleaks</code>.
-          </p>
-          <div class="project-tags">
-            <span class="tag--highlight">Nginx HTTPS & GPO CA</span>
-            <span class="tag--highlight">DNS Interno & NSSM</span>
-            <span>Hyper-V & RAID (iDRAC)</span>
-            <span>Uranium Backup & RPO</span>
-            <span>PostgreSQL & PowerShell</span>
-            <span>CI/CD & Gitleaks</span>
           </div>
         </article>
 
@@ -1422,7 +1400,7 @@
   </aside>
 
   <!-- Scripts -->
-  <script src="js/main.js?v=20"></script>
+  <script src="js/main.js?v=21"></script>
 </body>
 
 </html>

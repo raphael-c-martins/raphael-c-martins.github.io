@@ -174,31 +174,36 @@ function initExpandableDuties() {
   });
 }
 
-/* ── EXPANDABLE PROJECT DESCRIPTIONS (Mobile Clamping) ── */
+/* ── EXPANDABLE PROJECT DESCRIPTIONS (Desktop & Mobile) ─ */
 function initExpandableProjectDescriptions() {
   const descriptions = document.querySelectorAll('.project-card .project-desc');
   descriptions.forEach(desc => {
-    if (desc.textContent.trim().length > 130 && !desc.nextElementSibling?.classList?.contains('project-desc-toggle')) {
-      desc.classList.add('is-clampable');
+    if (desc.nextElementSibling?.classList?.contains('project-desc-toggle')) return;
 
-      const toggleBtn = document.createElement('button');
-      toggleBtn.type = 'button';
-      toggleBtn.className = 'project-desc-toggle';
-      toggleBtn.setAttribute('aria-expanded', 'false');
-      toggleBtn.innerHTML = `
-        <span>Ler detalhes</span>
-        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-      `;
-
-      toggleBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const isExpanded = desc.classList.toggle('is-expanded');
-        toggleBtn.setAttribute('aria-expanded', isExpanded);
-        toggleBtn.querySelector('span').textContent = isExpanded ? 'Recolher detalhes' : 'Ler detalhes';
-      });
-
-      desc.parentNode.insertBefore(toggleBtn, desc.nextSibling);
+    desc.classList.add('is-clampable');
+    const isOverflowing = desc.scrollHeight > desc.clientHeight + 12;
+    if (!isOverflowing) {
+      desc.classList.remove('is-clampable');
+      return;
     }
+
+    const toggleBtn = document.createElement('button');
+    toggleBtn.type = 'button';
+    toggleBtn.className = 'project-desc-toggle';
+    toggleBtn.setAttribute('aria-expanded', 'false');
+    toggleBtn.innerHTML = `
+      <span>Ver mais</span>
+      <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+    `;
+
+    toggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isExpanded = desc.classList.toggle('is-expanded');
+      toggleBtn.setAttribute('aria-expanded', isExpanded);
+      toggleBtn.querySelector('span').textContent = isExpanded ? 'Ver menos' : 'Ver mais';
+    });
+
+    desc.parentNode.insertBefore(toggleBtn, desc.nextSibling);
   });
 }
 

@@ -588,8 +588,77 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 .expand-trigger-block { padding-top: 8px; margin-bottom: 8px; }
 .expand-trigger-block.open .expand-btn i { transform: rotate(180deg); }
 
-/* Clamping e Botão de Expandir Descrição do Projeto */
-.project-desc-toggle { display: none; }
+/* Clamping e Botão Ver mais / Ver menos na Descrição do Projeto (Desktop & Mobile) */
+.project-desc.is-clampable {
+  max-height: 6.7em;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 6px;
+  transition: max-height 0.28s ease;
+}
+.project-card--full .project-desc.is-clampable {
+  max-height: 4.95em;
+}
+.project-desc.is-clampable::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.2em;
+  background: linear-gradient(to bottom, transparent, var(--surface-card));
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.project-desc.is-expanded {
+  max-height: 2200px !important;
+  margin-bottom: 10px;
+}
+.project-desc.is-expanded::after {
+  opacity: 0;
+}
+.project-card--featured .project-desc.is-clampable::after {
+  background: linear-gradient(to bottom, transparent, #0f131f);
+}
+[data-theme="light"] .project-card--featured .project-desc.is-clampable::after {
+  background: linear-gradient(to bottom, transparent, var(--surface-card));
+}
+.project-desc-toggle {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  cursor: pointer;
+  margin-top: 2px;
+  margin-bottom: 14px;
+  padding: 4px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: color var(--transition), opacity var(--transition);
+}
+.project-desc-toggle:hover {
+  opacity: 0.8;
+}
+.project-desc-toggle i {
+  font-size: 0.68rem;
+  transition: transform var(--transition);
+}
+.project-desc-toggle[aria-expanded="true"] i {
+  transform: rotate(180deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-desc.is-clampable,
+  .project-desc.is-clampable::after,
+  .project-desc-toggle i {
+    transition: none;
+  }
+}
 .mobile-project-hidden { display: none !important; }
 .projects-mobile-more-wrap { display: none; }
 
@@ -772,9 +841,16 @@ body.menu-locked {
 @media (min-width: 900px) {
   .projects-grid {
     grid-template-columns: repeat(3, 1fr);
+    align-items: start;
   }
   .project-card--featured {
     grid-column: span 2;
+  }
+  .project-card--full {
+    grid-column: 1 / -1;
+  }
+  .project-card {
+    height: auto;
   }
 }
 
@@ -1738,42 +1814,12 @@ body.menu-locked {
     font-size: 0.78rem;
   }
 
-  /* Clamping de Descrição e Botão Ver Mais no Mobile */
+  /* Cards mobile: compacto por padrão com "Ver mais" */
   .project-desc.is-clampable {
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-    line-clamp: 3;
-    position: relative;
+    max-height: 5.0em;
   }
-  .project-desc.is-expanded {
-    -webkit-line-clamp: unset !important;
-    display: block !important;
-  }
-  .project-desc-toggle {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: none;
-    border: none;
-    color: var(--accent);
-    font-size: 0.76rem;
-    font-weight: 700;
-    font-family: var(--font-mono);
-    cursor: pointer;
-    margin-top: 6px;
-    margin-bottom: 12px;
-    padding: 4px 0;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-  .project-desc-toggle i {
-    font-size: 0.68rem;
-    transition: transform var(--transition);
-  }
-  .project-desc-toggle[aria-expanded="true"] i {
-    transform: rotate(180deg);
+  .project-card--full .project-desc.is-clampable {
+    max-height: 5.0em;
   }
 
   /* Botão "Ver Mais Projetos" no Mobile */
