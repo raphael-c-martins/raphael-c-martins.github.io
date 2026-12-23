@@ -588,77 +588,128 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 .expand-trigger-block { padding-top: 8px; margin-bottom: 8px; }
 .expand-trigger-block.open .expand-btn i { transform: rotate(180deg); }
 
-/* Clamping e Botão Ver mais / Ver menos na Descrição do Projeto (Desktop & Mobile) */
-.project-desc.is-clampable {
-  max-height: 6.7em;
-  overflow: hidden;
-  position: relative;
-  margin-bottom: 6px;
-  transition: max-height 0.28s ease;
+/* Destaques estruturados nos cards full-width (Suíte e Actum) */
+.project-lead {
+  font-size: 0.94rem;
+  color: var(--text-2);
+  line-height: 1.62;
+  margin-bottom: 18px;
+  max-width: 98ch;
 }
-.project-card--full .project-desc.is-clampable {
-  max-height: 4.95em;
+.project-lead strong {
+  color: var(--text-1);
 }
-.project-desc.is-clampable::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 2.2em;
-  background: linear-gradient(to bottom, transparent, var(--surface-card));
-  pointer-events: none;
-  transition: opacity 0.2s ease;
+.project-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 18px;
 }
-.project-desc.is-expanded {
-  max-height: 2200px !important;
-  margin-bottom: 10px;
+.project-pillar {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.025);
 }
-.project-desc.is-expanded::after {
-  opacity: 0;
+[data-theme="light"] .project-pillar {
+  background: #f8fafc;
+  border-color: #e2e8f0;
 }
-.project-card--featured .project-desc.is-clampable::after {
-  background: linear-gradient(to bottom, transparent, #0f131f);
-}
-[data-theme="light"] .project-card--featured .project-desc.is-clampable::after {
-  background: linear-gradient(to bottom, transparent, var(--surface-card));
-}
-.project-desc-toggle {
+.project-pillar__title {
   display: inline-flex;
   align-items: center;
-  align-self: flex-start;
-  gap: 6px;
-  background: none;
-  border: none;
-  color: var(--accent);
-  font-size: 0.76rem;
-  font-weight: 700;
+  gap: 7px;
   font-family: var(--font-mono);
-  cursor: pointer;
-  margin-top: 2px;
-  margin-bottom: 14px;
-  padding: 4px 0;
+  font-size: 0.74rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  transition: color var(--transition), opacity var(--transition);
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  margin-bottom: 6px;
 }
-.project-desc-toggle:hover {
-  opacity: 0.8;
+[data-theme="light"] .project-pillar__title {
+  color: #0f172a;
 }
-.project-desc-toggle i {
-  font-size: 0.68rem;
+.project-pillar p {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--text-2);
+  margin: 0;
+}
+.project-pillar p strong {
+  color: var(--text-1);
+}
+.project-details-extra {
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-left: 3px solid var(--accent);
+  background: rgba(201, 168, 76, 0.05);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.88rem;
+  line-height: 1.62;
+  color: var(--text-2);
+}
+[data-theme="light"] .project-details-extra {
+  border-left-color: #0f172a;
+  background: #f1f5f9;
+}
+.project-details-extra p + p {
+  margin-top: 8px;
+}
+.card-actions--inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  justify-content: flex-start;
+}
+.card-actions--inline .btn {
+  width: auto;
+  flex: 0 0 auto;
+  padding: 0 20px;
+}
+.btn--ghost {
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-2);
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+}
+.btn--ghost:hover {
+  color: var(--text-1);
+  border-color: var(--accent);
+}
+.btn--ghost i {
+  font-size: 0.72rem;
   transition: transform var(--transition);
 }
-.project-desc-toggle[aria-expanded="true"] i {
+.btn--ghost[aria-expanded="true"] i {
   transform: rotate(180deg);
 }
-@media (prefers-reduced-motion: reduce) {
-  .project-desc.is-clampable,
-  .project-desc.is-clampable::after,
-  .project-desc-toggle i {
-    transition: none;
+@media (max-width: 900px) {
+  .project-pillars {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .card-actions--inline {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .card-actions--inline .btn {
+    width: 100%;
+    justify-content: center;
   }
 }
+
+/* Clamping e Botão de Expandir Descrição (apenas Mobile) */
+.project-desc-toggle { display: none; }
 .mobile-project-hidden { display: none !important; }
 .projects-mobile-more-wrap { display: none; }
 
@@ -840,17 +891,21 @@ body.menu-locked {
 
 @media (min-width: 900px) {
   .projects-grid {
-    grid-template-columns: repeat(3, 1fr);
-    align-items: start;
+    grid-template-columns: repeat(6, 1fr);
+    align-items: stretch;
+  }
+  .project-card {
+    grid-column: span 2;
+    height: 100%;
   }
   .project-card--featured {
-    grid-column: span 2;
+    grid-column: span 4;
   }
   .project-card--full {
     grid-column: 1 / -1;
   }
-  .project-card {
-    height: auto;
+  .projects-grid:not(.is-filtered) .project-card--pair {
+    grid-column: span 3;
   }
 }
 
@@ -1814,12 +1869,43 @@ body.menu-locked {
     font-size: 0.78rem;
   }
 
-  /* Cards mobile: compacto por padrão com "Ver mais" */
+  /* Clamping de Descrição e Botão Ver Mais no Mobile */
   .project-desc.is-clampable {
-    max-height: 5.0em;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-clamp: 4;
+    position: relative;
   }
-  .project-card--full .project-desc.is-clampable {
-    max-height: 5.0em;
+  .project-desc.is-expanded {
+    -webkit-line-clamp: unset !important;
+    display: block !important;
+  }
+  .project-desc-toggle {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 6px;
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-size: 0.76rem;
+    font-weight: 700;
+    font-family: var(--font-mono);
+    cursor: pointer;
+    margin-top: 2px;
+    margin-bottom: 12px;
+    padding: 4px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .project-desc-toggle i {
+    font-size: 0.68rem;
+    transition: transform var(--transition);
+  }
+  .project-desc-toggle[aria-expanded="true"] i {
+    transform: rotate(180deg);
   }
 
   /* Botão "Ver Mais Projetos" no Mobile */

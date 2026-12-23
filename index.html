@@ -41,7 +41,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="css/style.css?v=29" />
+  <link rel="stylesheet" href="css/style.css?v=30" />
 
   <!-- Anti-FOUC Theme Init & Reset de Scroll no Topo -->
   <script>
@@ -841,15 +841,29 @@
           </div>
           <h3 class="project-title">Suíte de Ferramentas Web (Hub Operacional)</h3>
           <p class="project-subtitle">Plataforma Integrada de Gestão de TI, Auditoria 24/7 & Assistente IA</p>
-          <div class="project-desc">
+          <p class="project-lead">
+            Plataforma corporativa full-stack desenvolvida do zero (<strong>FastAPI + React</strong>) e mantida em produção 24/7 em VM dedicada (Ubuntu Server) no <strong>Proxmox VE</strong>, centralizando o suporte, a segurança e a automação operacional do 2º Ofício de Itaboraí.
+          </p>
+          <div class="project-pillars">
+            <div class="project-pillar">
+              <span class="project-pillar__title"><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Active Directory &amp; Inventário</span>
+              <p>Coleta automatizada via <strong>GPOs customizadas</strong>, auditoria em tempo real de logons em +60 estações, painel e modal interativo de alertas, conformidade <strong>BitLocker</strong> agendada (<code>Schedule.Service COM</code>) e monitoramento remoto de saúde <strong>SMART / RAID</strong>.</p>
+            </div>
+            <div class="project-pillar">
+              <span class="project-pillar__title"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Auditoria 24/7 &amp; Hardening</span>
+              <p>Auditoria contínua de File System (<strong>SACL NTFS 4660/4663</strong>) via ponte <strong>WinRM + DPAPI <code>LocalMachine</code></strong>, resiliência pós-queda de energia em montagens <strong>CIFS/<code>autofs</code></strong>, Visualizador de Processos e hardening auditado (<strong>AUD-01–26</strong>, 390+ testes).</p>
+            </div>
+            <div class="project-pillar">
+              <span class="project-pillar__title"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Automação, IA &amp; Documentos</span>
+              <p><strong>Assistente IA Read-Only</strong> com <em>Zero-Token Fast Path</em> e <strong>Command Palette (<code>Ctrl+K</code>)</strong>, comparador/exclusão em lote de <strong>.TIFF/PDF</strong> em memória (PyMuPDF), QR Code, scripts/scraper, testador de hardware e logs via WebSockets.</p>
+            </div>
+          </div>
+          <div class="project-details-extra" hidden>
             <p>
-              Plataforma corporativa full-stack desenvolvida para centralizar, automatizar e sustentar toda a operação de TI e infraestrutura do 2º Ofício de Itaboraí, rodando em produção 24/7 em máquina virtual dedicada (Ubuntu Server) orquestrada em Proxmox VE com arquitetura assíncrona desacoplada (FastAPI e React).
+              Toda a esteira de coleta e inventário foi construída autonomamente sobre Políticas de Grupo (GPOs) do Active Directory, sem agentes invasivos pagos. Na camada de segurança, a auditoria <strong>AUD-01 a AUD-26</strong> consolidou proteção anti-DNS-rebinding em HTTP e WebSockets, cookies <code>HttpOnly</code>, validação estrita Pydantic (<code>extra="forbid"</code>), leitura segura de logs, isolamento da ponte WinRM sem senha em texto puro e suíte com mais de <strong>390 testes automatizados</strong>.
             </p>
             <p>
-              A coleta e ingestão distribuída de dados e telemetria de todo o parque de máquinas é viabilizada por meio de <strong>Políticas de Grupo (GPOs) customizadas, criadas e configuradas de forma autônoma no Active Directory</strong> (orquestrando scripts de coleta, inventário e parâmetros de auditoria). A partir dessa esteira, o sistema reúne módulos vitais de governança e suporte diário: <strong>auditoria em tempo real de logons do Active Directory</strong> em mais de 60 estações de trabalho para rastreabilidade de acessos e detecção de contas bloqueadas; <strong>auditoria contínua de File System 24/7</strong> via WinRM com monitoramento de criação, alteração e deleção de arquivos críticos (SACL 4660/4663), gravação atômica diária e auto-recuperação (backfill); <strong>inventário automatizado de hardware e software</strong> do parque de máquinas com painel gráfico e modal interativo de alertas (<em>Crítico</em>, <em>Inativo</em>, <em>Segurança/AD</em> e <em>MAC Duplicado</em>), filtros clicáveis e monitoramento remoto de saúde SMART e arranjos RAID dos servidores; além do <strong>Visualizador de Processos</strong> para inspeção em tempo real de estações autorizadas da rede com preservação de evidências em JSON/CSV.
-            </p>
-            <p>
-              Conta também com <strong>coletor e painel de conformidade BitLocker</strong> agendado via <code>Schedule.Service COM</code> (sem salvar senhas), <strong>resiliência pós-queda de energia em montagens CIFS/<code>autofs</code></strong> e ponte segura <strong>WinRM com DPAPI <code>LocalMachine</code></strong>; endurecimento de segurança auditado (<strong>AUD-01 a AUD-26</strong>: anti-DNS-rebinding, cookies <code>HttpOnly</code>, validação estrita Pydantic e mais de <strong>390 testes automatizados</strong>). Além disso, traz um <strong>Assistente IA integrado</strong> acessível em todas as telas e <strong>Command Palette (<code>Ctrl+K</code>)</strong> para navegação imediata, desenvolvido com Google Gemini Flash e roteador local <em>Zero-Token Fast Path</em> (respostas instantâneas a 0ms) em modo seguro (Read-Only) para consultar histórico de logins de usuários e checar disponibilidade de servidores; além de comparador lado a lado e exclusão em lote de documentos <strong>.TIFF/PDF</strong> processados em memória (PyMuPDF), gerador/leitor de QR Code, módulo de scripts e automações (Scraper, Auditoria RGI e Renomeação em lote), testador interativo de hardware e streaming de logs via WebSockets ao vivo.
+              Na rotina diária de atendimento, o módulo de <strong>BitLocker</strong> preserva o último estado confirmado do volume <code>C:</code> separado de falhas de coleta recente; o <strong>Visualizador de Processos</strong> exporta evidências em JSON/CSV; e os alertas de inventário classificam automaticamente máquinas <em>Críticas</em>, <em>Inativas</em>, com pendência de <em>Segurança/AD</em> ou <em>MAC duplicado</em>.
             </p>
           </div>
           <div class="project-tags">
@@ -863,10 +877,14 @@
             <span>Assistente IA Read-Only</span>
             <span>Hardening & 390+ Testes</span>
           </div>
-          <div class="card-actions">
+          <div class="card-actions card-actions--inline">
             <button class="btn btn--outline btn-cert"
               data-gallery="imgs/projetos/suite-de-ferramentas/suite1.png,imgs/projetos/suite-de-ferramentas/suite2.png,imgs/projetos/suite-de-ferramentas/suite3.png,imgs/projetos/suite-de-ferramentas/suite4.png,imgs/projetos/suite-de-ferramentas/suite5.png,imgs/projetos/suite-de-ferramentas/suite6.png,imgs/projetos/suite-de-ferramentas/suite7.png,imgs/projetos/suite-de-ferramentas/suite8.png,imgs/projetos/suite-de-ferramentas/suite9.png,imgs/projetos/suite-de-ferramentas/suite10.png,imgs/projetos/suite-de-ferramentas/suite11.png,imgs/projetos/suite-de-ferramentas/suite12.png,imgs/projetos/suite-de-ferramentas/suite13.png">
-              <i class="fa-solid fa-images"></i> Visualize Imagens de Demonstração (Dados Fictícios)
+              <i class="fa-solid fa-images"></i> Imagens de Demonstração (13 Telas · Dados Fictícios)
+            </button>
+            <button class="btn btn--ghost project-details-btn" type="button" aria-expanded="false">
+              <span>Ver detalhes técnicos</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
             </button>
           </div>
         </article>
@@ -878,13 +896,30 @@
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Interno (Parceria)</span>
           </div>
           <h3 class="project-title">Ecossistema Interno Actum (4 Sistemas Integrados)</h3>
-          <p class="project-subtitle">Intranet, Gestão de TI (incluindo Controle de Selos), Processos e Financeiro · Infraestrutura, HTTPS & GPO</p>
-          <div class="project-desc">
+          <p class="project-subtitle">Intranet, Gestão de TI (com Controle de Selos), Processos e Financeiro · Infraestrutura, HTTPS & GPO</p>
+          <p class="project-lead">
+            Família de sistemas corporativos (<strong>Next.js 16 + Prisma + PostgreSQL</strong>) <strong>idealizada originalmente pelo meu supervisor de TI e desenvolvida em parceria</strong>. Minha atuação concentra-se na infraestrutura de produção, segurança, serviços e sustentação contínua dos quatro sistemas.
+          </p>
+          <div class="project-pillars">
+            <div class="project-pillar">
+              <span class="project-pillar__title"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Os 4 Sistemas Integrados</span>
+              <p><strong>Actum HOME</strong> (intranet, mural e ciência obrigatória), <strong>Actum TI</strong> (chamados, cofre <code>AES-256-GCM</code> e <strong>controle de selos XML/MAS integrado e evoluído</strong>), <strong>Actum PRO</strong> (RGI/Notas, certificados e motor Python) e <strong>Actum FNC</strong> (caixa e tesouraria).</p>
+            </div>
+            <div class="project-pillar">
+              <span class="project-pillar__title"><i class="fa-solid fa-lock" aria-hidden="true"></i> DNS, HTTPS &amp; Serviços</span>
+              <p>Registros de <strong>DNS interno</strong>, proxy reverso <strong>Nginx com HTTPS</strong> (certificado SAN próprio de 10 anos e HSTS), <strong>GPO no Active Directory</strong> distribuindo a CA raiz confiável e padronização de serviços Windows via <strong>NSSM</strong> (incluindo o motor Python isolado).</p>
+            </div>
+            <div class="project-pillar">
+              <span class="project-pillar__title"><i class="fa-solid fa-server" aria-hidden="true"></i> Backups, Saúde &amp; CI/CD</span>
+              <p>Scripts PowerShell de instalação/deploy e backup automático <strong>PostgreSQL</strong>, monitoramento <strong>RAID (iDRAC/Intel RST), Hyper-V, Uranium Backup (RPO por perfil)</strong>, alertas SMTP, validação de proxy loopback e pipelines CI com <code>gitleaks</code> nos 4 repositórios.</p>
+            </div>
+          </div>
+          <div class="project-details-extra" hidden>
             <p>
-              Família de sistemas web corporativos (<strong>Next.js 16 + Prisma + PostgreSQL</strong>) <strong>idealizada originalmente pelo meu supervisor de TI e desenvolvida em parceria</strong>, reunindo quatro frentes integradas em produção: <strong>Actum HOME</strong> (intranet, mural, calendário e avisos com ciência obrigatória), <strong>Actum TI</strong> (chamados, demandas, cofre de credenciais <code>AES-256-GCM</code>, <strong>controle de selos eletrônicos XML/MAS integrado e evoluído</strong>, monitoramento de backups Uranium/Hyper-V e saúde RAID/SMTP), <strong>Actum PRO</strong> (processos RGI & Notas, certificados digitais e motor Python embutido de documentos) e <strong>Actum FNC</strong> (fechamento de caixa e tesouraria).
+              Para manter o ecossistema 100% independente de ferramentas pessoais, o motor de documentos Python do <strong>Actum PRO</strong> foi embutido como serviço próprio via <strong>NSSM</strong> em loopback local (Ghostscript, LibreOffice e <code>rembg</code>), com healthcheck automatizado e integração ao fluxo de deploy e rollback PowerShell.
             </p>
             <p>
-              Minha atuação concentra-se na arquitetura de infraestrutura, segurança e sustentação contínua em produção: configuração de <strong>DNS interno</strong>, proxy reverso <strong>Nginx com HTTPS (certificado SAN próprio e HSTS)</strong> e <strong>GPO no Active Directory</strong> distribuindo a CA raiz confiável; padronização de serviços Windows via <strong>NSSM</strong> (incluindo o motor Python embutido 100% desacoplado), scripts PowerShell de atualização/instalação e backup automático PostgreSQL, monitoramento <strong>RAID (iDRAC/Intel RST), Hyper-V, Uranium Backup (RPO por perfil)</strong>, alertas SMTP, sessões e validação de proxy loopback e pipelines CI com <code>gitleaks</code> nos 4 repositórios.
+              A padronização HTTPS com certificado SAN interno e GPO de confiança raiz eliminou avisos de navegador em todas as estações do domínio sem depender de CA pública, mantendo operação híbrida segura durante a migração dos links internos.
             </p>
           </div>
           <div class="project-tags">
@@ -898,36 +933,34 @@
             <span>Cofre AES-256-GCM</span>
             <span>CI/CD & Gitleaks</span>
           </div>
-          <div class="card-actions">
+          <div class="card-actions card-actions--inline">
             <button class="btn btn--outline btn-cert"
               data-gallery="imgs/projetos/actum/actum1.png,imgs/projetos/actum/actum2.png,imgs/projetos/actum/actum3.png,imgs/projetos/actum/actum4.png,imgs/projetos/actum/actum5.png,imgs/projetos/actum/actum6.png">
-              <i class="fa-solid fa-images"></i> Visualize Imagens de Demonstração (Dados Fictícios / Censurados)
+              <i class="fa-solid fa-images"></i> Imagens de Demonstração (6 Telas · Censuradas)
+            </button>
+            <button class="btn btn--ghost project-details-btn" type="button" aria-expanded="false">
+              <span>Ver detalhes técnicos</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
             </button>
           </div>
         </article>
 
-        <!-- 3. OTIMIZADOR WINDOWS (Infra / Hardening - 2 Colunas) -->
-        <article class="project-card project-card--featured" data-category="infra" data-reveal>
+        <!-- 3. OTIMIZADOR WINDOWS (Infra / Hardening - 1 Coluna) -->
+        <article class="project-card" data-category="infra" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--desktop">Infra & Hardening</span>
             <span class="badge-status"><i class="fa-solid fa-box-archive"></i> Open Source</span>
           </div>
           <h3 class="project-title">Otimizador de Windows 10/11</h3>
-          <p class="project-subtitle">Utilitário Nativo em C# / WPF para Hardening, Privacidade e Desempenho (v15.1.4)</p>
+          <p class="project-subtitle">Executável Nativo em C# / WPF para Hardening e Desempenho (v15.1.4)</p>
           <p class="project-desc">
-            Aplicativo desktop nativo e portátil desenvolvido em <strong>C# (.NET Framework 4.8 / WPF)</strong> para auditoria,
-            limpeza profunda e blindagem de segurança em estações Windows 10 e 11 — funciona mesmo onde políticas bloqueiam
-            PowerShell ou Batch. Bloqueia telemetria e IA invasiva (Windows Recall, Copilot e Click-to-Do), aplica
-            <strong>hardening reversível de rede e protocolo SMB</strong> (Admin Shares, SMBv1, WDigest, LLMNR, NetBIOS, UAC/DEP),
-            suporta <code>-DryRun</code>, aloca <code>5%</code> de shadowstorage VSS com Ponto de Restauração WMI, corrige remoção
-            Appx/DISM/OneDrive/WinGet e grava logs seguros anti-<em>ReparsePoint</em> com rollback exato (<code>-Undo</code>).
+            Utilitário portátil em <strong>C# (.NET Framework 4.8 / WPF)</strong> — roda mesmo com PowerShell/Batch bloqueados. Bloqueia telemetria e IA invasiva (Recall, Copilot), aplica <strong>hardening reversível SMB/UAC/DEP</strong>, suporta <code>-DryRun</code>, shadowstorage VSS (5%), Ponto de Restauração WMI, logs anti-<em>ReparsePoint</em> e rollback exato (<code>-Undo</code>).
           </p>
           <div class="project-tags">
             <span class="tag--highlight">C# / .NET 4.8 WPF</span>
             <span class="tag--highlight">Hardening SMB & UAC</span>
             <span>Zero Telemetria & Recall</span>
-            <span>Dry-Run, VSS & Rollback (-Undo)</span>
-            <span>Administração Windows</span>
+            <span>Dry-Run & Rollback (-Undo)</span>
           </div>
           <div class="card-actions">
             <button class="btn btn--outline btn-cert"
@@ -1174,7 +1207,7 @@
         </article>
 
         <!-- 10. RMS MARCENARIA (Landing Page Comercial) -->
-        <article class="project-card" data-category="web" data-reveal>
+        <article class="project-card project-card--pair" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">Landing Page</span>
             <span class="badge-status badge-status--dev"><i class="fa-solid fa-code"></i> Em Desenvolvimento</span>
@@ -1196,7 +1229,7 @@
         </article>
 
         <!-- 11. INTERACTIVE ANNIVERSARY TEMPLATE (Front-End / UI) -->
-        <article class="project-card" data-category="web" data-reveal>
+        <article class="project-card project-card--pair" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">UI & Animação 3D</span>
             <span class="badge-status badge-status--online">Online</span>
@@ -1400,7 +1433,7 @@
   </aside>
 
   <!-- Scripts -->
-  <script src="js/main.js?v=21"></script>
+  <script src="js/main.js?v=22"></script>
 </body>
 
 </html>
