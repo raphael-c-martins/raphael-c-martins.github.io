@@ -383,7 +383,42 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
 .hero-summary {
   font-size: 1rem; color: var(--text-2); max-width: 660px;
-  margin: 0 auto 30px; line-height: 1.75;
+  margin: 0 auto 18px; line-height: 1.75;
+}
+.hero-availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  margin-bottom: 26px;
+  border-radius: 999px;
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  background: rgba(52, 211, 153, 0.08);
+  color: var(--text-1);
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color var(--transition), background var(--transition);
+}
+.hero-availability:hover {
+  border-color: rgba(52, 211, 153, 0.65);
+  background: rgba(52, 211, 153, 0.14);
+}
+.status-dot-static {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  flex-shrink: 0;
+}
+[data-theme="light"] .hero-availability {
+  border-color: rgba(16, 185, 129, 0.4);
+  background: rgba(16, 185, 129, 0.08);
+  color: #065f46;
+}
+[data-theme="light"] .hero-availability:hover {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.15);
 }
 .hero-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px; }
 .hero-social { display: flex; gap: 12px; justify-content: center; }
