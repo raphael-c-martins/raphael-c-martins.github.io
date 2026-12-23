@@ -14,6 +14,7 @@ Este documento atua como diário de bordo e central de auditoria arquitetural do
   - Removidos os 3 cards de `index.html`, suas linhas em `README.md` e as pastas `imgs/projetos/corcel-visualizer-3d/` e `imgs/projetos/pkhunt-auxiliar/`, mantendo a grade desktop simétrica em **`5×3` (14 projetos, 15 células)**.
   - Contadores recalculados: `all: 14`, `web: 9`, `qa: 1`, `desktop: 1`, `infra: 5`.
   - Termos padronizados em `index.html`, `README.md` e `docs/Curriculo-Raphael-C-Martins.pdf`: `PromoBot` → **`PromoAgent`**, `BugSync Bot` → **`BugSync — Agente QA`**, `Chatbot / Assistente IA` → **`Assistente IA`**, `bots` → **`agentes`**.
+  - Refinamento visual da Página 2 do PDF: removidas as etiquetas (*tags*) laterais dos projetos, substituído *Controle de Selos Eletrônicos* por *Ecossistema Interno Actum* (parceria com a supervisão de TI) e removidas referências a `Caddy` no PDF.
 
 ### [2026-12-23] - Reorientação do Currículo PDF (Suporte/SysAdmin), Correções & Expansão da Vitrine (11 → 17 Projetos)
 - **Decisão:** Reorientar o currículo em PDF (`docs/Curriculo-Raphael-C-Martins.pdf`) para vagas de **Analista de Suporte Técnico / Administrador de Sistemas (SysAdmin)**, corrigir divergências de datas/versões encontradas na auditoria entre outubro e dezembro de 2026, e expandir a vitrine web (`11 → 17` projetos, mantendo 6 linhas completas de 3 colunas sem espaços órfãos) com capturas 100% fictícias geradas em ambientes locais isolados (`127.0.0.1` + `%TEMP%`).
