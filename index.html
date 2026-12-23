@@ -833,134 +833,98 @@
 
       <div class="projects-grid" id="projects-grid">
 
-        <!-- 1. SUÍTE DE FERRAMENTAS WEB (Corporativo / Largura Total - 3 Colunas) -->
+        <!-- 1. SUÍTE DE FERRAMENTAS WEB (Corporativo / Largura Total) -->
         <article class="project-card project-card--featured project-card--full" data-category="web infra" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--corp">Ferramenta Corporativa</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
           </div>
           <h3 class="project-title">Suíte de Ferramentas Web (Hub Operacional)</h3>
-          <p class="project-subtitle">Plataforma Integrada de Gestão de TI, Auditoria 24/7 & Assistente IA</p>
+          <p class="project-subtitle">Central de Suporte, Monitoramento e Automação de TI</p>
           <p class="project-lead">
-            Plataforma corporativa full-stack desenvolvida do zero (<strong>FastAPI + React</strong>) e mantida em produção 24/7 em VM dedicada (Ubuntu Server) no <strong>Proxmox VE</strong>, centralizando o suporte, a segurança e a automação operacional do 2º Ofício de Itaboraí.
+            Sistema interno que desenvolvi para centralizar o dia a dia de TI do 2º Ofício de Itaboraí. Roda 24h em servidor virtual Linux e reúne suporte, acompanhamento de máquinas e automações em um só painel.
           </p>
           <div class="project-pillars">
             <div class="project-pillar">
-              <span class="project-pillar__title"><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Active Directory &amp; Inventário</span>
-              <p>Coleta automatizada via <strong>GPOs customizadas</strong>, auditoria em tempo real de logons em +60 estações, painel e modal interativo de alertas, conformidade <strong>BitLocker</strong> agendada (<code>Schedule.Service COM</code>) e monitoramento remoto de saúde <strong>SMART / RAID</strong>.</p>
+              <span class="project-pillar__title"><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Active Directory e Inventário</span>
+              <p>Acompanhamento de acessos em mais de 60 computadores, inventário automático de hardware e software via GPOs, status do BitLocker e alertas de saúde de discos.</p>
             </div>
             <div class="project-pillar">
-              <span class="project-pillar__title"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Auditoria 24/7 &amp; Hardening</span>
-              <p>Auditoria contínua de File System (<strong>SACL NTFS 4660/4663</strong>) via ponte <strong>WinRM + DPAPI <code>LocalMachine</code></strong>, resiliência pós-queda de energia em montagens <strong>CIFS/<code>autofs</code></strong>, Visualizador de Processos e hardening auditado (<strong>AUD-01–26</strong>, 390+ testes).</p>
+              <span class="project-pillar__title"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Auditoria e Rede</span>
+              <p>Registro contínuo de alterações em arquivos importantes da rede, reconexão automática após quedas de energia e consulta de processos abertos em máquinas autorizadas.</p>
             </div>
             <div class="project-pillar">
-              <span class="project-pillar__title"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Automação, IA &amp; Documentos</span>
-              <p><strong>Assistente IA Read-Only</strong> com <em>Zero-Token Fast Path</em> e <strong>Command Palette (<code>Ctrl+K</code>)</strong>, comparador/exclusão em lote de <strong>.TIFF/PDF</strong> em memória (PyMuPDF), QR Code, scripts/scraper, testador de hardware e logs via WebSockets.</p>
+              <span class="project-pillar__title"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Ferramentas do Dia a Dia</span>
+              <p>Assistente interno de consulta rápida, comparação e limpeza de arquivos TIFF e PDF, gerador de QR Code, scripts de apoio, testador de teclado e leitura de logs ao vivo.</p>
             </div>
-          </div>
-          <div class="project-details-extra" hidden>
-            <p>
-              Toda a esteira de coleta e inventário foi construída autonomamente sobre Políticas de Grupo (GPOs) do Active Directory, sem agentes invasivos pagos. Na camada de segurança, a auditoria <strong>AUD-01 a AUD-26</strong> consolidou proteção anti-DNS-rebinding em HTTP e WebSockets, cookies <code>HttpOnly</code>, validação estrita Pydantic (<code>extra="forbid"</code>), leitura segura de logs, isolamento da ponte WinRM sem senha em texto puro e suíte com mais de <strong>390 testes automatizados</strong>.
-            </p>
-            <p>
-              Na rotina diária de atendimento, o módulo de <strong>BitLocker</strong> preserva o último estado confirmado do volume <code>C:</code> separado de falhas de coleta recente; o <strong>Visualizador de Processos</strong> exporta evidências em JSON/CSV; e os alertas de inventário classificam automaticamente máquinas <em>Críticas</em>, <em>Inativas</em>, com pendência de <em>Segurança/AD</em> ou <em>MAC duplicado</em>.
-            </p>
           </div>
           <div class="project-tags">
-            <span class="tag--highlight">React + FastAPI</span>
-            <span class="tag--highlight">BitLocker & WinRM/DPAPI</span>
-            <span>GPOs & Active Directory (SACL)</span>
-            <span>CIFS / autofs & Proxmox VE</span>
-            <span>Auditoria Contínua 24/7</span>
-            <span>Monitoramento SRE & RAID</span>
-            <span>Visualizador de Processos</span>
-            <span>Assistente IA Read-Only</span>
-            <span>Hardening & 390+ Testes</span>
+            <span class="tag--highlight">React</span>
+            <span class="tag--highlight">FastAPI</span>
+            <span>Active Directory</span>
+            <span>Proxmox VE</span>
+            <span>BitLocker</span>
+            <span>WebSockets</span>
           </div>
           <div class="card-actions card-actions--inline">
             <button class="btn btn--outline btn-cert"
               data-gallery="imgs/projetos/suite-de-ferramentas/suite1.png,imgs/projetos/suite-de-ferramentas/suite2.png,imgs/projetos/suite-de-ferramentas/suite3.png,imgs/projetos/suite-de-ferramentas/suite4.png,imgs/projetos/suite-de-ferramentas/suite5.png,imgs/projetos/suite-de-ferramentas/suite6.png,imgs/projetos/suite-de-ferramentas/suite7.png,imgs/projetos/suite-de-ferramentas/suite8.png,imgs/projetos/suite-de-ferramentas/suite9.png,imgs/projetos/suite-de-ferramentas/suite10.png,imgs/projetos/suite-de-ferramentas/suite11.png,imgs/projetos/suite-de-ferramentas/suite12.png,imgs/projetos/suite-de-ferramentas/suite13.png">
-              <i class="fa-solid fa-images"></i> Imagens de Demonstração (13 Telas · Dados Fictícios)
-            </button>
-            <button class="btn btn--ghost project-details-btn" type="button" aria-expanded="false">
-              <span>Ver detalhes técnicos</span>
-              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+              <i class="fa-solid fa-images"></i> Imagens de Demonstração (13 Telas)
             </button>
           </div>
         </article>
 
-        <!-- 2. ECOSSISTEMA INTERNO ACTUM (Parceria / Largura Total - 3 Colunas) -->
+        <!-- 2. ECOSSISTEMA INTERNO ACTUM (Parceria / Largura Total) -->
         <article class="project-card project-card--featured project-card--full" data-category="web infra" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--corp">Plataforma Corporativa · Parceria</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Interno (Parceria)</span>
           </div>
           <h3 class="project-title">Ecossistema Interno Actum (4 Sistemas Integrados)</h3>
-          <p class="project-subtitle">Intranet, Gestão de TI (com Controle de Selos), Processos e Financeiro · Infraestrutura, HTTPS & GPO</p>
+          <p class="project-subtitle">Intranet, Gestão de TI, Processos e Financeiro</p>
           <p class="project-lead">
-            Família de sistemas corporativos (<strong>Next.js 16 + Prisma + PostgreSQL</strong>) <strong>idealizada originalmente pelo meu supervisor de TI e desenvolvida em parceria</strong>. Minha atuação concentra-se na infraestrutura de produção, segurança, serviços e sustentação contínua dos quatro sistemas.
+            Conjunto de quatro sistemas internos idealizado pelo meu supervisor de TI e desenvolvido em parceria. Fico responsável principalmente pela infraestrutura, segurança de rede, backups e manutenção no dia a dia.
           </p>
           <div class="project-pillars">
             <div class="project-pillar">
-              <span class="project-pillar__title"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Os 4 Sistemas Integrados</span>
-              <p><strong>Actum HOME</strong> (intranet, mural e ciência obrigatória), <strong>Actum TI</strong> (chamados, cofre <code>AES-256-GCM</code> e <strong>controle de selos XML/MAS integrado e evoluído</strong>), <strong>Actum PRO</strong> (RGI/Notas, certificados e motor Python) e <strong>Actum FNC</strong> (caixa e tesouraria).</p>
+              <span class="project-pillar__title"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Os 4 Sistemas</span>
+              <p>Actum HOME (intranet e avisos), Actum TI (chamados, cofre de senhas e controle de selos eletrônicos integrado), Actum PRO (processos e documentos) e Actum FNC (caixa e financeiro).</p>
             </div>
             <div class="project-pillar">
-              <span class="project-pillar__title"><i class="fa-solid fa-lock" aria-hidden="true"></i> DNS, HTTPS &amp; Serviços</span>
-              <p>Registros de <strong>DNS interno</strong>, proxy reverso <strong>Nginx com HTTPS</strong> (certificado SAN próprio de 10 anos e HSTS), <strong>GPO no Active Directory</strong> distribuindo a CA raiz confiável e padronização de serviços Windows via <strong>NSSM</strong> (incluindo o motor Python isolado).</p>
+              <span class="project-pillar__title"><i class="fa-solid fa-lock" aria-hidden="true"></i> Rede e Acesso Interno</span>
+              <p>Configuração de endereços internos (DNS), acesso seguro via HTTPS com certificado confiável distribuído pela rede e serviços organizados para subir automaticamente no servidor.</p>
             </div>
             <div class="project-pillar">
-              <span class="project-pillar__title"><i class="fa-solid fa-server" aria-hidden="true"></i> Backups, Saúde &amp; CI/CD</span>
-              <p>Scripts PowerShell de instalação/deploy e backup automático <strong>PostgreSQL</strong>, monitoramento <strong>RAID (iDRAC/Intel RST), Hyper-V, Uranium Backup (RPO por perfil)</strong>, alertas SMTP, validação de proxy loopback e pipelines CI com <code>gitleaks</code> nos 4 repositórios.</p>
+              <span class="project-pillar__title"><i class="fa-solid fa-server" aria-hidden="true"></i> Backups e Monitoramento</span>
+              <p>Rotinas automáticas de backup dos bancos de dados, acompanhamento dos backups dos servidores, alertas de falha por e-mail e verificação básica de segurança no código.</p>
             </div>
-          </div>
-          <div class="project-details-extra" hidden>
-            <p>
-              Para manter o ecossistema 100% independente de ferramentas pessoais, o motor de documentos Python do <strong>Actum PRO</strong> foi embutido como serviço próprio via <strong>NSSM</strong> em loopback local (Ghostscript, LibreOffice e <code>rembg</code>), com healthcheck automatizado e integração ao fluxo de deploy e rollback PowerShell.
-            </p>
-            <p>
-              A padronização HTTPS com certificado SAN interno e GPO de confiança raiz eliminou avisos de navegador em todas as estações do domínio sem depender de CA pública, mantendo operação híbrida segura durante a migração dos links internos.
-            </p>
           </div>
           <div class="project-tags">
-            <span class="tag--highlight">Next.js 16 & PostgreSQL</span>
-            <span class="tag--highlight">Nginx HTTPS & GPO CA</span>
-            <span>DNS Interno & NSSM</span>
-            <span>Controle de Selos (XML/MAS)</span>
-            <span>Motor Python Embutido</span>
-            <span>Hyper-V & RAID (iDRAC)</span>
-            <span>Uranium Backup & RPO</span>
-            <span>Cofre AES-256-GCM</span>
-            <span>CI/CD & Gitleaks</span>
-          </div>
-          <div class="card-actions card-actions--inline">
-            <button class="btn btn--outline btn-cert"
-              data-gallery="imgs/projetos/actum/actum1.png,imgs/projetos/actum/actum2.png,imgs/projetos/actum/actum3.png,imgs/projetos/actum/actum4.png,imgs/projetos/actum/actum5.png,imgs/projetos/actum/actum6.png">
-              <i class="fa-solid fa-images"></i> Imagens de Demonstração (6 Telas · Censuradas)
-            </button>
-            <button class="btn btn--ghost project-details-btn" type="button" aria-expanded="false">
-              <span>Ver detalhes técnicos</span>
-              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-            </button>
+            <span class="tag--highlight">Next.js</span>
+            <span class="tag--highlight">PostgreSQL</span>
+            <span>Windows Server</span>
+            <span>Nginx HTTPS</span>
+            <span>Hyper-V</span>
+            <span>Backups</span>
           </div>
         </article>
 
-        <!-- 3. OTIMIZADOR WINDOWS (Infra / Hardening - 1 Coluna) -->
+        <!-- 3. OTIMIZADOR WINDOWS (Infra / Hardening) -->
         <article class="project-card" data-category="infra" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--desktop">Infra & Hardening</span>
             <span class="badge-status"><i class="fa-solid fa-box-archive"></i> Open Source</span>
           </div>
           <h3 class="project-title">Otimizador de Windows 10/11</h3>
-          <p class="project-subtitle">Executável Nativo em C# / WPF para Hardening e Desempenho (v15.1.4)</p>
+          <p class="project-subtitle">Utilitário Portátil para Limpeza, Privacidade e Segurança (v15.1.4)</p>
           <p class="project-desc">
-            Utilitário portátil em <strong>C# (.NET Framework 4.8 / WPF)</strong> — roda mesmo com PowerShell/Batch bloqueados. Bloqueia telemetria e IA invasiva (Recall, Copilot), aplica <strong>hardening reversível SMB/UAC/DEP</strong>, suporta <code>-DryRun</code>, shadowstorage VSS (5%), Ponto de Restauração WMI, logs anti-<em>ReparsePoint</em> e rollback exato (<code>-Undo</code>).
+            Programa portátil feito em C# que ajuda a limpar, acelerar e deixar o Windows 10 e 11 mais seguro, mesmo em computadores que bloqueiam scripts. Desativa telemetria e recursos de IA indesejados, fecha brechas comuns de rede e permite testar antes e desfazer tudo se precisar.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">C# / .NET 4.8 WPF</span>
-            <span class="tag--highlight">Hardening SMB & UAC</span>
-            <span>Zero Telemetria & Recall</span>
-            <span>Dry-Run & Rollback (-Undo)</span>
+            <span class="tag--highlight">C# / WPF</span>
+            <span>.NET 4.8</span>
+            <span>Segurança Windows</span>
+            <span>Reversão</span>
           </div>
           <div class="card-actions">
             <button class="btn btn--outline btn-cert"
@@ -974,50 +938,41 @@
           </div>
         </article>
 
-        <!-- 5. PROMOAGENT (Linux 24/7 / SysAdmin) -->
+        <!-- 4. PROMOAGENT (Linux 24/7) -->
         <article class="project-card" data-category="infra" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--desktop">Linux & Automação</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Produção 24/7</span>
           </div>
           <h3 class="project-title">PromoAgent — Automação 24/7</h3>
-          <p class="project-subtitle">Operação Contínua em Ubuntu Server, systemd, Tailscale & PostgreSQL</p>
+          <p class="project-subtitle">Agente de Curadoria de Ofertas em Servidor Linux</p>
           <p class="project-desc">
-            Agente multi-perfil de curadoria de ofertas mantido em produção 24/7 em VM <strong>Ubuntu Server (Proxmox VE)</strong>
-            gerenciada por dois serviços <strong><code>systemd</code></strong>. Conta com acesso administrativo remoto seguro via
-            <strong>Tailscale (VPN mesh)</strong>, scripts shell de deploy e rollback atômico com releases datadas, trava de instância
-            única, validações DNS anti-SSRF, failover automático entre APIs de IA (Gemini/Groq), migrations aditivas em
-            <strong>PostgreSQL (Supabase)</strong> e mais de <strong>780 testes automatizados</strong>.
+            Agente que ajuda na curadoria e montagem diária de ofertas para dois perfis diferentes. Fica rodando o tempo todo em um servidor Linux próprio, com acesso remoto seguro, atualização rápida com opção de voltar atrás e banco de dados na nuvem.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">Ubuntu Server & systemd</span>
-            <span class="tag--highlight">Tailscale (VPN Mesh)</span>
-            <span>Deploy & Rollback Shell</span>
-            <span>Anti-SSRF & Failover IA</span>
-            <span>PostgreSQL (Supabase)</span>
-            <span>780+ Testes</span>
+            <span class="tag--highlight">Ubuntu Server</span>
+            <span>Python</span>
+            <span>Tailscale</span>
+            <span>PostgreSQL</span>
           </div>
         </article>
 
-        <!-- 3. HOW TO COMPLETE DEX (Web App / Destaque Online) -->
+        <!-- 5. HOW TO COMPLETE DEX -->
         <article class="project-card" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">Web Application</span>
             <span class="badge-status badge-status--online">Online</span>
           </div>
           <h3 class="project-title">How To Complete Dex</h3>
-          <p class="project-subtitle">Guia Interativo para Completar a Pokédex (FireRed & LeafGreen)</p>
+          <p class="project-subtitle">Guia Interativo para Completar a Pokédex</p>
           <p class="project-desc">
-            Aplicação web desenvolvida para auxiliar jogadores de Pokémon a completarem 100% da Pokédex de forma visual e intuitiva, sem depender de guias longos em texto. Abrange os jogos <strong>FireRed/LeafGreen (Kanto/Sevii)</strong> e <strong>Ruby/Sapphire/Emerald (Hoenn, 78 localidades)</strong>, com seletor multi-geração, conquistas, autenticação via <strong>login Google e recuperação de senha</strong>, sincronização na nuvem (Supabase/Neon), <code>tsconfig strict</code>, auditoria <code>AUD-26–29</code> e área administrativa com editor visual e ferramenta de balde de tinta (Canvas API).
+            Site feito para ajudar jogadores de Pokémon a completarem a Pokédex de forma visual, sem precisar ler guias enormes. Já cobre as regiões de Kanto e Hoenn com mapa interativo, login com Google, progresso salvo na nuvem e painel para editar os mapas.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">React 19</span>
+            <span class="tag--highlight">React</span>
             <span>TypeScript</span>
-            <span>Vite</span>
-            <span>Tailwind v4</span>
-            <span>Zustand</span>
-            <span>Supabase BaaS</span>
-            <span>Canvas API (Admin)</span>
+            <span>Tailwind</span>
+            <span>Supabase</span>
           </div>
           <div class="card-actions">
             <a href="https://how-to-complete-dex.vercel.app" target="_blank" rel="noopener noreferrer"
@@ -1031,31 +986,23 @@
           </div>
         </article>
 
-        <!-- 4. MEDIA STUDIO (Web App / Utilitário de Mídia) -->
+        <!-- 6. MEDIA STUDIO -->
         <article class="project-card" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">Web App - Utilitário</span>
             <span class="badge-status"><i class="fa-solid fa-box-archive"></i> Open Source</span>
           </div>
           <h3 class="project-title">Media Studio</h3>
-          <p class="project-subtitle">Hub Local Unificado de Download de Mídias e Extração de Frames</p>
+          <p class="project-subtitle">Download de Mídias e Extração de Frames Local</p>
           <p class="project-desc">
-            Aplicação web full-stack desenvolvida em <strong>Python (FastAPI) e Vanilla JS SPA</strong> que unificou os antigos
-            projetos <em>MediaDownloader Pro</em> e <em>FrameStudio PRO</em> em um único workspace modular e <strong>100% livre de
-            anúncios, pop-ups ou rastreadores</strong>. Permite baixar vídeos, fotos e carrosséis (incluindo correções de Instagram) com
-            acompanhamento em tempo real via <strong>SSE</strong> (<code>yt-dlp</code> e <code>FFmpeg</code>), navegar quadro a quadro com
-            extração em resolução nativa (<strong>OpenCV/PyAV</strong>), aplicar <strong>desfoque de placa com rastreamento</strong>,
-            tratar fotos <code>.HEIC</code>/EXIF com recorte <code>4:5</code> por ponto focal, suíte <strong>Playwright E2E</strong> e
-            isolamento em <code>127.0.0.1</code> com proteções anti-SSRF e anti-CSRF.
+            Ferramenta local criada para juntar dois projetos antigos em um lugar só, sem anúncios ou rastreadores. Baixa vídeos, fotos e carrosséis, tira frames na qualidade original, trata fotos de celular e ajuda a borrar placas em vídeos.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">Python & FastAPI</span>
-            <span class="tag--highlight">PyAV & OpenCV</span>
-            <span>Vanilla JS SPA</span>
-            <span>Server-Sent Events (SSE)</span>
-            <span>yt-dlp & FFmpeg</span>
+            <span class="tag--highlight">Python</span>
+            <span>FastAPI</span>
+            <span>FFmpeg</span>
+            <span>OpenCV</span>
             <span>SQLite</span>
-            <span>100% Local & Sem Ads</span>
           </div>
           <div class="card-actions">
             <button class="btn btn--outline btn-cert"
@@ -1069,50 +1016,41 @@
           </div>
         </article>
 
-        <!-- 9. BUGSYNC (QA & Confiabilidade / Destaque QA) -->
+        <!-- 7. BUGSYNC — AGENTE QA -->
         <article class="project-card project-card--qa" data-category="qa" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--qa">QA & Confiabilidade</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
           </div>
           <h3 class="project-title">BugSync — Agente QA</h3>
-          <p class="project-subtitle">Agente para Discord de Registro e Gestão de Testes de QA</p>
+          <p class="project-subtitle">Agente para Discord de Registro e Gestão de Testes</p>
           <p class="project-desc">
-            Agente em Python que conecta o chat de equipes de tecnologia diretamente a uma planilha de controle de testes no Google
-            Sheets. Pelo próprio Discord, quem está testando pode registrar falhas por janelas modais simples, consultar o status
-            de bugs por comandos rápidos e receber avisos automáticos com o resumo diário dos testes realizados.
+            Agente em Python que liga o chat da equipe no Discord a uma planilha de controle de testes no Google Sheets. Por lá dá para registrar falhas, consultar o andamento dos erros e receber um resumo diário automático.
           </p>
           <div class="project-tags">
-            <span class="tag--qa">Python 3.9+</span>
+            <span class="tag--qa">Python</span>
             <span class="tag--qa">discord.py</span>
-            <span class="tag--qa">Google Sheets API</span>
-            <span>Webhooks Apps Script</span>
-            <span>Triagem de Bugs (P0-P2)</span>
-            <span>Automação QA</span>
+            <span>Google Sheets</span>
+            <span>QA</span>
           </div>
         </article>
 
-        <!-- 6. DEVPAD (Web App / Produtividade) -->
+        <!-- 8. DEVPAD -->
         <article class="project-card" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">Web Application</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
           </div>
           <h3 class="project-title">DevPad</h3>
-          <p class="project-subtitle">Bloco de Notas e Gestão de Tarefas para Desenvolvedores</p>
+          <p class="project-subtitle">Bloco de Notas e Tarefas para Desenvolvedores</p>
           <p class="project-desc">
-            Aplicativo web para organização pessoal de desenvolvedores, reunindo anotações técnicas, documentações de projetos e tarefas
-            diárias em um só lugar (atualizado para <strong>Next.js 16.4.2</strong>). Conta com editor de texto rico com blocos de código,
-            <strong>arquivamento de projetos</strong>, sino de lembretes por inatividade, relogin em modal sem perder alterações, login na
-            nuvem e assistente de inteligência artificial integrado para resumir notas e organizar pendências.
+            Bloco de notas e organizador de tarefas feito para uso diário de quem programa. Reúne anotações com blocos de código, projetos arquivados, lembretes de tarefas paradas, login na nuvem e um assistente de IA para resumir pendências.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">Next.js 16</span>
+            <span class="tag--highlight">Next.js</span>
             <span>TypeScript</span>
-            <span>Prisma ORM</span>
-            <span>Supabase PostgreSQL</span>
-            <span>Row-Level Security</span>
-            <span>TipTap Editor</span>
+            <span>Prisma</span>
+            <span>PostgreSQL</span>
           </div>
           <div class="card-actions">
             <button class="btn btn--outline btn-cert"
@@ -1122,26 +1060,22 @@
           </div>
         </article>
 
-        <!-- 7. FINANCE APP (Web App / Finanças) -->
+        <!-- 9. FINANCE APP -->
         <article class="project-card" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">Web Application</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
           </div>
           <h3 class="project-title">Finance App & Investment Hub</h3>
-          <p class="project-subtitle">Painel de Controle Financeiro Pessoal e Investimentos</p>
+          <p class="project-subtitle">Painel de Controle Financeiro e Investimentos</p>
           <p class="project-desc">
-            Painel web para acompanhar gastos do dia a dia, saldo de contas e carteira de investimentos (ações e criptomoedas).
-            Atualiza cotações de moedas e ativos automaticamente, calcula o patrimônio total e apresenta relatórios visuais limpos
-            para facilitar o planejamento financeiro mês a mês.
+            Painel web para acompanhar gastos do mês, saldo das contas e carteira de investimentos. Atualiza cotações automaticamente e mostra relatórios simples para facilitar o controle financeiro pessoal.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">Next.js App Router</span>
+            <span class="tag--highlight">Next.js</span>
             <span>TypeScript</span>
             <span>Zustand</span>
-            <span>TailwindCSS</span>
-            <span>APIs em Tempo Real</span>
-            <span>Auditoria SRE</span>
+            <span>Tailwind</span>
           </div>
           <div class="card-actions">
             <button class="btn btn--outline btn-cert"
@@ -1151,24 +1085,22 @@
           </div>
         </article>
 
-        <!-- 8. I LOVE SECURITY (Cibersegurança / Utilitário) -->
+        <!-- 10. I LOVE SECURITY -->
         <article class="project-card" data-category="desktop" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--corp">Web App - Utilitário</span>
             <span class="badge-status"><i class="fa-solid fa-box-archive"></i> Open Source</span>
           </div>
           <h3 class="project-title">I Love Security</h3>
-          <p class="project-subtitle">Edição e Processamento Seguro de Documentos Offline</p>
+          <p class="project-subtitle">Edição e Conversão de Documentos Offline</p>
           <p class="project-desc">
-            Inspirado no <em>iLovePDF</em>, o projeto foi desenvolvido como uma alternativa soberana para quem busca controle total sobre seus arquivos, executando <strong>100% localmente no hardware da própria máquina</strong> (<em>Zero Data Leak</em>). Além do organizador visual de páginas PDF/TIF, compressor e removedor de fundo com IA offline, reúne agora conversão para <strong>PDF/A</strong>, <strong>criptografia AES-256</strong>, marca d'água, limpeza de metadados, achatamento de PDF, suporte a <strong>BigTIFF até 4 GB</strong> e guia de implantação <strong>HTTPS on-premise via GPO</strong>.
+            Inspirado no iLovePDF, mas rodando tudo no próprio computador para não enviar documentos sensíveis para a internet. Organiza, comprime, converte para PDF/A, coloca senha ou marca d'água, remove fundo de imagens offline e lida bem com arquivos grandes.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">Python & FastAPI</span>
-            <span class="tag--highlight">PDF/A & AES-256</span>
-            <span>IA Local (Zero Leak)</span>
-            <span>BigTIFF até 4 GB</span>
-            <span>HTTPS on-premise & GPO</span>
-            <span>Vanilla JS & Canvas</span>
+            <span class="tag--highlight">Python</span>
+            <span>FastAPI</span>
+            <span>PDF/A</span>
+            <span>100% Offline</span>
           </div>
           <div class="card-actions">
             <button class="btn btn--outline btn-cert"
@@ -1182,71 +1114,58 @@
           </div>
         </article>
 
-        <!-- 9. RELÍQUIAS ITABORAÍ (Web App / Acervo) -->
+        <!-- 11. RELÍQUIAS ITABORAÍ -->
         <article class="project-card" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">Blog</span>
             <span class="badge-status badge-status--dev"><i class="fa-solid fa-code"></i> Em Desenvolvimento</span>
           </div>
           <h3 class="project-title">Relíquias Itaboraí — The Motor Hub</h3>
-          <p class="project-subtitle">Blog, Fórum & Acervo Automotivo (Extensão do Instagram)</p>
+          <p class="project-subtitle">Blog, Fórum e Acervo Automotivo</p>
           <p class="project-desc">
-            Plataforma web em desenvolvimento criada para complementar meu projeto de página automotiva no Instagram. O objetivo
-            é oferecer um espaço no estilo blog e fórum, reunindo matérias completas, histórias de carros clássicos e cobertura de eventos
-            com muito mais detalhes do que cabe nas redes sociais. O projeto está privado durante a construção e prevê recursos como
-            consulta de placas de veículos, álbum de flagras pela cidade e área de comunidade.
+            Site em desenvolvimento para complementar minha página automotiva no Instagram. A ideia é ter um espaço estilo blog e fórum para histórias de carros clássicos, eventos e consulta de registros da comunidade.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">Vanilla JS</span>
-            <span>HTML5 & CSS3</span>
-            <span>Supabase BaaS</span>
+            <span class="tag--highlight">JavaScript</span>
+            <span>HTML / CSS</span>
+            <span>Supabase</span>
             <span>PostgreSQL</span>
-            <span>Blog & Fórum</span>
-            <span>Integração Instagram</span>
           </div>
         </article>
 
-        <!-- 10. RMS MARCENARIA (Landing Page Comercial) -->
+        <!-- 12. RMS MARCENARIA -->
         <article class="project-card project-card--pair" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">Landing Page</span>
             <span class="badge-status badge-status--dev"><i class="fa-solid fa-code"></i> Em Desenvolvimento</span>
           </div>
           <h3 class="project-title">RMS Marcenaria e Reformas</h3>
-          <p class="project-subtitle">Site Comercial com Simulador de Orçamentos para Marcenaria</p>
+          <p class="project-subtitle">Site Comercial com Simulador de Orçamentos</p>
           <p class="project-desc">
-            Site profissional desenvolvido para uma marcenaria especializada em móveis planejados sob medida. Apresenta galeria
-            de projetos finalizados dividida por cômodos (cozinhas, quartos e salas) e um simulador interativo em que o cliente escolhe
-            o ambiente desejado e já envia uma mensagem personalizada direto para o WhatsApp da empresa.
+            Site feito para uma marcenaria de móveis planejados. Mostra fotos dos trabalhos divididas por ambiente e tem um simulador simples para o cliente escolher o cômodo e já mandar o pedido pronto no WhatsApp.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">React 19</span>
-            <span>Vite</span>
-            <span>Tailwind CSS v4</span>
-            <span>Lucide React</span>
-            <span>WhatsApp Integration</span>
+            <span class="tag--highlight">React</span>
+            <span>Tailwind</span>
+            <span>WhatsApp</span>
           </div>
         </article>
 
-        <!-- 11. INTERACTIVE ANNIVERSARY TEMPLATE (Front-End / UI) -->
+        <!-- 13. INTERACTIVE ANNIVERSARY TEMPLATE -->
         <article class="project-card project-card--pair" data-category="web" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--web">UI & Animação 3D</span>
             <span class="badge-status badge-status--online">Online</span>
           </div>
           <h3 class="project-title">Interactive Anniversary Template</h3>
-          <p class="project-subtitle">Página Comemorativa Interativa com Carta Animada em 3D</p>
+          <p class="project-subtitle">Página Comemorativa com Carta Animada em 3D</p>
           <p class="project-desc">
-            Página interativa criada como um presente virtual para datas especiais. Traz um envelope animado em 3D que se abre na tela
-            para revelar uma carta personalizada, música de fundo com <strong>controle de volume e player compacto mobile</strong>,
-            partículas decorativas, animações com <strong>motion tokens</strong> e galeria para fotos marcantes.
+            Página interativa criada como presente digital para datas especiais. Tem um envelope em 3D que abre para mostrar uma carta personalizada, música com controle de volume, player compacto no celular e galeria de fotos.
           </p>
           <div class="project-tags">
-            <span class="tag--highlight">CSS 3D Animations</span>
-            <span>Vanilla JavaScript</span>
-            <span>Design Responsivo</span>
-            <span>Audio Integration</span>
-            <span>Netlify Deploy</span>
+            <span class="tag--highlight">HTML / CSS 3D</span>
+            <span>JavaScript</span>
+            <span>Netlify</span>
           </div>
           <div class="card-actions">
             <a href="https://interactive-anniversary-template.netlify.app/" target="_blank" rel="noopener noreferrer"

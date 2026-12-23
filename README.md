@@ -35,19 +35,19 @@ O projeto foi inteiramente construído em **Vanilla Puro (HTML5 + CSS3 + JavaScr
 
 | Projeto | Categoria | Tecnologias Principais | Status |
 |---|---|---|---|
-| **Suíte de Ferramentas Web** | Ferramenta Corporativa | React, FastAPI, BitLocker, WinRM/DPAPI, CIFS/`autofs`, Active Directory (GPOs), Proxmox VE, 390+ Testes | Projeto Privado 🔒 (13 Telas) |
-| **Ecossistema Interno Actum** | Plataforma Corporativa · Parceria | Parceria com supervisão de TI — 4 sistemas (HOME, TI c/ Controle de Selos XML/MAS, PRO c/ motor Python, FNC), DNS, Nginx HTTPS/GPO CA, NSSM, Hyper-V, RAID/iDRAC, Uranium Backup, Gitleaks | Interno (Parceria) 🔒 (6 Telas Demo/Censuradas) |
-| **Otimizador de Windows 10/11 (v15.1.4)** | Infra & Hardening | C# / .NET 4.8 WPF, Hardening SMB & UAC, Zero Telemetria, Dry-Run, VSS & Rollback (-Undo) | Open Source 📦 (4 Telas Demo) |
-| **I Love Security** | Cibersegurança & Privacidade | Python, FastAPI, PDF/A, AES-256, BigTIFF 4 GB, IA Local (Zero Leak), HTTPS/GPO | Open Source 📦 (4 Telas) |
-| **PromoAgent — Automação 24/7** | Linux & Automação | Ubuntu Server (Proxmox VE), `systemd`, Tailscale VPN, Deploy/Rollback Shell, Anti-SSRF, 780+ Testes | Produção 24/7 🔒 |
-| **How To Complete Dex** | Web Application | React 19, TypeScript (strict), Kanto/Hoenn, Login Google, Zustand, Supabase/Neon | [Online 🟢](https://how-to-complete-dex.vercel.app) |
-| **Media Studio** | Web Application | Python, FastAPI, SSE, yt-dlp, PyAV/OpenCV, Desfoque de placa, `.HEIC`/EXIF, Playwright E2E | Open Source 📦 (4 Telas) |
-| **BugSync — Agente QA** | QA & Confiabilidade | Python, discord.py, Google Sheets API, Apps Script Webhooks | Projeto Privado 🔒 |
-| **DevPad** | Web Application | Next.js 16.4.2, TypeScript, Prisma ORM, Supabase RLS, TipTap, Arquivamento & Lembretes | Projeto Privado 🔒 (4 Telas) |
-| **Finance App & Investment Hub** | Web Application | Next.js App Router, TypeScript, Zustand, APIs Real-Time | Projeto Privado 🔒 (4 Telas) |
-| **Relíquias Itaboraí — Motor Hub** | Web Application | Vanilla JS, Supabase BaaS, Blog/Fórum & Extensão Instagram | Em Desenvolvimento 🚧 |
-| **RMS Marcenaria e Reformas** | Landing Page Comercial | React 19, Vite, Tailwind CSS v4, Lucide React, WhatsApp | Em Desenvolvimento 🚧 |
-| **Interactive Anniversary Template** | UI & Animação 3D | HTML5, CSS 3D Animations, Volume & Player Mobile, Motion Tokens | [Online 🟢](https://interactive-anniversary-template.netlify.app/) |
+| **Suíte de Ferramentas Web** | Ferramenta Corporativa | React, FastAPI, Active Directory, Proxmox VE, BitLocker, WebSockets | Projeto Privado 🔒 (13 Telas) |
+| **Ecossistema Interno Actum** | Plataforma Corporativa · Parceria | Parceria com supervisão de TI — 4 sistemas (HOME, TI c/ selos, PRO, FNC), Next.js, PostgreSQL, Nginx HTTPS, Hyper-V, Backups | Interno (Parceria) 🔒 |
+| **Otimizador de Windows 10/11 (v15.1.4)** | Infra & Hardening | C# / WPF, .NET 4.8, Segurança Windows, Reversão | Open Source 📦 (4 Telas Demo) |
+| **PromoAgent — Automação 24/7** | Linux & Automação | Ubuntu Server, Python, Tailscale, PostgreSQL | Produção 24/7 🔒 |
+| **How To Complete Dex** | Web Application | React, TypeScript, Tailwind, Supabase | [Online 🟢](https://how-to-complete-dex.vercel.app) |
+| **Media Studio** | Web Application | Python, FastAPI, FFmpeg, OpenCV, SQLite | Open Source 📦 (4 Telas) |
+| **BugSync — Agente QA** | QA & Confiabilidade | Python, discord.py, Google Sheets, QA | Projeto Privado 🔒 |
+| **DevPad** | Web Application | Next.js, TypeScript, Prisma, PostgreSQL | Projeto Privado 🔒 (4 Telas) |
+| **Finance App & Investment Hub** | Web Application | Next.js, TypeScript, Zustand, Tailwind | Projeto Privado 🔒 (4 Telas) |
+| **I Love Security** | Cibersegurança & Privacidade | Python, FastAPI, PDF/A, 100% Offline | Open Source 📦 (4 Telas) |
+| **Relíquias Itaboraí — The Motor Hub** | Web Application | JavaScript, HTML / CSS, Supabase, PostgreSQL | Em Desenvolvimento 🚧 |
+| **RMS Marcenaria e Reformas** | Landing Page Comercial | React, Tailwind, WhatsApp | Em Desenvolvimento 🚧 |
+| **Interactive Anniversary Template** | UI & Animação 3D | HTML / CSS 3D, JavaScript, Netlify | [Online 🟢](https://interactive-anniversary-template.netlify.app/) |
 
 ---
 
