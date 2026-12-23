@@ -134,7 +134,7 @@
           <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Currículo (PDF)
         </a>
         <a href="#projetos" id="btn-projetos" class="btn btn--primary">
-          <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Explorar Projetos (11)
+          <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Explorar Projetos (17)
         </a>
         <a href="#contato" id="btn-contato" class="btn btn--outline">
           <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Vamos Conversar
@@ -163,7 +163,7 @@
       <!-- Métricas Executivas de Impacto -->
       <div class="hero-stats" data-reveal>
         <div class="hero-stat-card">
-          <span class="hero-stat-num" data-count="11">11</span>
+          <span class="hero-stat-num" data-count="17">17</span>
           <span class="hero-stat-label">Projetos Construídos</span>
         </div>
         <div class="hero-stat-card">
@@ -288,32 +288,37 @@
               <li><strong>Infraestrutura & Redes:</strong> Montagem, padronização de imagens de SO, manutenção
                 preventiva de hardware, switches, nobreaks e gerenciamento do cabeamento lógico estruturado.
                 Participação ativa no redesenho da rede corporativa interna para melhorar desempenho e segmentação.</li>
-              <li><strong>Gestão de Servidores & Virtualização (Proxmox VE):</strong> Configuração física e lógica autônoma de
+              <li><strong>Gestão de Servidores & Virtualização (Proxmox VE & Hyper-V):</strong> Configuração física e lógica autônoma de
                 servidor dedicado com arranjo RAID 1 (focado em espelhamento, redundância e tolerância a falhas) e implantação de
-                hipervisor bare-metal Proxmox VE (Debian). Criação, dimensionamento e administração contínua de Máquinas
-                Virtuais (VMs) e containers para sustentação de sistemas locais corporativos em ambiente isolado (hospedando a
-                própria Suíte de Ferramentas Web e o I Love Security).</li>
-              <li><strong>Active Directory & Cibersegurança:</strong> Administração de contas de usuário e políticas de
-                grupo (GPOs) no Windows Server. Monitoramento de segurança em tempo real com Kaspersky EDR e controle de
-                acessos por privilégios mínimos.</li>
+                hipervisor bare-metal Proxmox VE (Debian), além de operação em <strong>Windows Server / Hyper-V</strong> (réplica, failover e migração de VMs/storage).
+                Administração de serviços web internos em Linux (<code>systemd</code>, Nginx, Caddy) e Windows (<strong>NSSM</strong>),
+                hospedando a Suíte de Ferramentas Web, o I Love Security e o ecossistema interno desenvolvido em parceria com a supervisão de TI.</li>
+              <li><strong>Active Directory, DNS, HTTPS & Cibersegurança:</strong> Administração de contas, privilégios mínimos (RBAC) e políticas de
+                grupo (GPOs) customizadas (coleta de inventário, auditoria e distribuição de certificados raiz confiáveis). Configuração de
+                <strong>DNS interno</strong>, proxy reverso <strong>Nginx com HTTPS (certificado SAN próprio e HSTS)</strong>, firewall,
+                monitoramento em tempo real com Kaspersky EDR, verificação automatizada de <strong>BitLocker</strong> e credenciais protegidas
+                (<strong>WinRM / DPAPI LocalMachine</strong>).</li>
               <li><strong>Sistema Proprietário de Monitoramento (Hub SRE):</strong> Desenvolvimento e deploy de uma suíte completa de
                 ferramentas web internas (React + FastAPI) hospedada nas VMs locais para monitoramento de infraestrutura,
-                Active Directory, processamento em lote de documentos pesados e telemetria de +60 estações (coletada via GPOs customizadas) em tempo real via WebSockets.</li>
-              <li><strong>Automação de Rotinas com Python:</strong> Desenvolvimento de scripts para inventário lógico e
-                físico de máquinas, visualizadores de logs customizados e cruzamento de dados.</li>
-              <li><strong>Operações & Contingência (SRE):</strong> Gestão diária de rotinas de Backup (servidores locais,
-                NAS e nuvem), abertura e acompanhamento de chamados com fornecedores via GLPI e controle de ativos de TI.</li>
+                Active Directory, auditoria SACL NTFS, resiliência CIFS/<code>autofs</code> pós-queda de energia, processamento em lote de documentos pesados e telemetria de +60 estações (coletada via GPOs customizadas) em tempo real via WebSockets.</li>
+              <li><strong>Automação de Rotinas com PowerShell, Bash & Python:</strong> Desenvolvimento de scripts para inventário lógico e
+                físico de máquinas, coletor agendado de BitLocker (<code>Schedule.Service COM</code>), visualizadores de logs customizados, deploy/rollback e cruzamento de dados.</li>
+              <li><strong>Operações & Contingência (SRE):</strong> Gestão diária de rotinas de Backup (servidores locais, NAS, nuvem,
+                <strong>Uranium Backup</strong> com RPO por perfil e backup automático PostgreSQL), monitoramento de saúde
+                <strong>RAID (iDRAC / Intel RST), SMART e alertas SMTP</strong>, acesso remoto seguro via <strong>Tailscale</strong>,
+                abertura e acompanhamento de chamados via GLPI e controle de ativos de TI.</li>
               <li><strong>Compliance & Digitalização:</strong> Envio de informações para plataformas regulatórias
                 (ONR, Ofício Eletrônico) e apoio contínuo em sistemas de digitalização e modernização do acervo RGI.</li>
             </ul>
             <div class="timeline-tags">
               <span class="tag">Windows Server</span>
               <span class="tag">Active Directory</span>
-              <span class="tag">Proxmox VE</span>
-              <span class="tag">Virtualização & RAID</span>
+              <span class="tag">Proxmox VE & Hyper-V</span>
+              <span class="tag">DNS & Nginx HTTPS</span>
+              <span class="tag">NSSM & systemd</span>
               <span class="tag">Kaspersky EDR</span>
-              <span class="tag">Automação Python</span>
-              <span class="tag">Backups & NAS</span>
+              <span class="tag">BitLocker & DPAPI</span>
+              <span class="tag">Backups & RAID/iDRAC</span>
               <span class="tag">GLPI</span>
             </div>
 
@@ -495,13 +500,17 @@
           <div class="skill-pills">
             <span class="skill-pill skill-pill--primary">Windows Server</span>
             <span class="skill-pill skill-pill--primary">Active Directory (GPOs)</span>
-            <span class="skill-pill skill-pill--primary">Proxmox VE (Virtualização)</span>
+            <span class="skill-pill skill-pill--primary">Proxmox VE & Hyper-V</span>
             <span class="skill-pill skill-pill--primary">Linux (Debian / Ubuntu)</span>
-            <span class="skill-pill">RAID 1 & Storage Bare-Metal</span>
+            <span class="skill-pill">DNS Interno & Nginx/Caddy HTTPS</span>
+            <span class="skill-pill">systemd & NSSM</span>
+            <span class="skill-pill">RAID 1, iDRAC & Intel RST</span>
+            <span class="skill-pill">CIFS / SMB & autofs</span>
+            <span class="skill-pill">Tailscale (VPN Mesh)</span>
             <span class="skill-pill">Redes TCP/IP & Subnets</span>
             <span class="skill-pill">Switches & Roteamento</span>
             <span class="skill-pill">Gestão de TI (GLPI)</span>
-            <span class="skill-pill">Rotinas de Backup (NAS / Nuvem)</span>
+            <span class="skill-pill">Uranium Backup / NAS / Nuvem</span>
             <span class="skill-pill">Nobreaks & Energia Crítica</span>
           </div>
         </div>
@@ -516,10 +525,14 @@
           </div>
           <div class="skill-pills">
             <span class="skill-pill skill-pill--primary">Kaspersky EDR</span>
+            <span class="skill-pill skill-pill--primary">BitLocker & SACL NTFS</span>
             <span class="skill-pill skill-pill--primary">Conformidade LGPD</span>
+            <span class="skill-pill">WinRM & DPAPI LocalMachine</span>
+            <span class="skill-pill">Hardening SMB / UAC / DEP</span>
             <span class="skill-pill">Hardening de SO (Windows/Linux)</span>
             <span class="skill-pill">Prevenção a Ransomware</span>
             <span class="skill-pill">Políticas de Acesso Mínimo (RBAC)</span>
+            <span class="skill-pill">Certificados SAN / HSTS</span>
             <span class="skill-pill">Autenticação MFA</span>
             <span class="skill-pill">Bloqueio de Telemetria</span>
           </div>
@@ -557,8 +570,9 @@
             <span class="skill-pill skill-pill--primary">MCP (Model Context Protocol)</span>
             <span class="skill-pill skill-pill--primary">Skills & Workflows</span>
             <span class="skill-pill skill-pill--primary">APIs REST & Integrações</span>
+            <span class="skill-pill">PowerShell & Bash</span>
             <span class="skill-pill">Git & GitHub</span>
-            <span class="skill-pill">CI/CD & GitHub Actions</span>
+            <span class="skill-pill">CI/CD, GitHub Actions & Gitleaks</span>
             <span class="skill-pill">Containers & Docker (LXC)</span>
             <span class="skill-pill">VS Code</span>
             <span class="skill-pill">Google Sheets API (gspread)</span>
@@ -586,7 +600,7 @@
         <article class="cert-card glass" data-reveal>
           <div class="cert-card__header">
             <i class="fa-solid fa-brain cert-icon" aria-hidden="true"></i>
-            <span class="cert-date">2026</span>
+            <span class="cert-date">out 2026</span>
           </div>
           <h3 class="cert-name">Bootcamp Bradesco — GenAI, Dados & Cybersecurity (52h)</h3>
           <p class="cert-issuer">DIO.me</p>
@@ -630,7 +644,7 @@
         <article class="cert-card glass" data-reveal>
           <div class="cert-card__header">
             <i class="fa-solid fa-shield-virus cert-icon" aria-hidden="true"></i>
-            <span class="cert-date">out 2024</span>
+            <span class="cert-date">jan 2025</span>
           </div>
           <h3 class="cert-name">Bootcamp Cibersegurança #2 — Santander (28h)</h3>
           <p class="cert-issuer">DIO.me</p>
@@ -810,11 +824,11 @@
 
       <!-- Abas de Filtros de Categoria -->
       <div class="filter-tabs" data-reveal role="tablist" aria-label="Filtrar projetos por categoria">
-        <button class="filter-btn active" data-filter="all">Todos <span class="filter-count">11</span></button>
-        <button class="filter-btn" data-filter="web">Web Applications <span class="filter-count">8</span></button>
-        <button class="filter-btn" data-filter="qa">QA & Automação <span class="filter-count">1</span></button>
+        <button class="filter-btn active" data-filter="all">Todos <span class="filter-count">17</span></button>
+        <button class="filter-btn" data-filter="web">Web Applications <span class="filter-count">11</span></button>
+        <button class="filter-btn" data-filter="qa">QA & Automação <span class="filter-count">2</span></button>
         <button class="filter-btn" data-filter="desktop">Desktop & Mídia <span class="filter-count">1</span></button>
-        <button class="filter-btn" data-filter="infra">Infra & Hardening <span class="filter-count">2</span></button>
+        <button class="filter-btn" data-filter="infra">Infra & Hardening <span class="filter-count">5</span></button>
       </div>
 
       <div class="projects-grid" id="projects-grid">
@@ -835,19 +849,19 @@
               A coleta e ingestão distribuída de dados e telemetria de todo o parque de máquinas é viabilizada por meio de <strong>Políticas de Grupo (GPOs) customizadas, criadas e configuradas de forma autônoma no Active Directory</strong> (orquestrando scripts de coleta, inventário e parâmetros de auditoria). A partir dessa esteira, o sistema reúne módulos vitais de governança e suporte diário: <strong>auditoria em tempo real de logons do Active Directory</strong> em mais de 60 estações de trabalho para rastreabilidade de acessos e detecção de contas bloqueadas; <strong>auditoria contínua de File System 24/7</strong> via WinRM com monitoramento de criação, alteração e deleção de arquivos críticos (SACL 4660/4663), gravação atômica diária e auto-recuperação (backfill); <strong>inventário automatizado de hardware e software</strong> do parque de máquinas com painel gráfico e modal interativo de alertas (<em>Crítico</em>, <em>Inativo</em>, <em>Segurança/AD</em> e <em>MAC Duplicado</em>), filtros clicáveis e monitoramento remoto de saúde SMART e arranjos RAID dos servidores; além do <strong>Visualizador de Processos</strong> para inspeção em tempo real de estações autorizadas da rede com preservação de evidências em JSON/CSV.
             </p>
             <p>
-              Conta também com um <strong>Chatbot / Assistente IA integrado</strong> acessível em todas as telas e <strong>Command Palette (<code>Ctrl+K</code>)</strong> para navegação imediata, desenvolvido com Google Gemini Flash e roteador local <em>Zero-Token Fast Path</em> (respostas instantâneas a 0ms) em modo seguro (Read-Only) para consultar histórico de logins de usuários e checar disponibilidade de servidores; além de comparador lado a lado e exclusão em lote de documentos <strong>.TIFF/PDF</strong> processados em memória (PyMuPDF), gerador/leitor de QR Code, módulo de scripts e automações (Scraper, Auditoria RGI e Renomeação em lote), testador interativo de hardware e streaming de logs via WebSockets ao vivo.
+              Conta também com <strong>coletor e painel de conformidade BitLocker</strong> agendado via <code>Schedule.Service COM</code> (sem salvar senhas), <strong>resiliência pós-queda de energia em montagens CIFS/<code>autofs</code></strong> e ponte segura <strong>WinRM com DPAPI <code>LocalMachine</code></strong>; endurecimento de segurança auditado (<strong>AUD-01 a AUD-26</strong>: anti-DNS-rebinding, cookies <code>HttpOnly</code>, validação estrita Pydantic e mais de <strong>390 testes automatizados</strong>). Além disso, traz um <strong>Chatbot / Assistente IA integrado</strong> acessível em todas as telas e <strong>Command Palette (<code>Ctrl+K</code>)</strong> para navegação imediata, desenvolvido com Google Gemini Flash e roteador local <em>Zero-Token Fast Path</em> (respostas instantâneas a 0ms) em modo seguro (Read-Only) para consultar histórico de logins de usuários e checar disponibilidade de servidores; além de comparador lado a lado e exclusão em lote de documentos <strong>.TIFF/PDF</strong> processados em memória (PyMuPDF), gerador/leitor de QR Code, módulo de scripts e automações (Scraper, Auditoria RGI e Renomeação em lote), testador interativo de hardware e streaming de logs via WebSockets ao vivo.
             </p>
           </div>
           <div class="project-tags">
             <span class="tag--highlight">React + FastAPI</span>
-            <span class="tag--highlight">Chatbot / Assistente IA</span>
+            <span class="tag--highlight">BitLocker & WinRM/DPAPI</span>
             <span>GPOs & Active Directory (SACL)</span>
-            <span>Cluster Proxmox VE</span>
+            <span>CIFS / autofs & Proxmox VE</span>
             <span>Auditoria Contínua 24/7</span>
             <span>Monitoramento SRE & RAID</span>
             <span>Visualizador de Processos</span>
-            <span>Processamento .TIFF/PDF</span>
-            <span>WebSockets em Tempo Real</span>
+            <span>Chatbot IA Read-Only</span>
+            <span>Hardening & 390+ Testes</span>
           </div>
           <div class="card-actions">
             <button class="btn btn--outline btn-cert"
@@ -864,28 +878,113 @@
             <span class="badge-status"><i class="fa-solid fa-box-archive"></i> Open Source</span>
           </div>
           <h3 class="project-title">Otimizador de Windows 10/11</h3>
-          <p class="project-subtitle">Utilitário Nativo em C# / WPF para Hardening, Privacidade e Desempenho (v15.1.3)</p>
+          <p class="project-subtitle">Utilitário Nativo em C# / WPF para Hardening, Privacidade e Desempenho (v15.1.4)</p>
           <p class="project-desc">
             Aplicativo desktop nativo e portátil desenvolvido em <strong>C# (.NET Framework 4.8 / WPF)</strong> para auditoria,
-            limpeza profunda e blindagem de segurança em estações Windows 10 e 11, com quatro perfis predefinidos (<em>Mínimo</em>,
-            <em>Recomendado</em>, <em>Máximo Desempenho</em> e <em>Personalizado</em>). Bloqueia telemetria e recursos invasivos de IA
-            (Windows Recall, Copilot e Click-to-Do), aplica <strong>hardening reversível de rede e protocolo SMB</strong> (desativação de
-            Admin Shares, WDigest, LLMNR, NetBIOS e reforço de UAC/DEP), suporta simulação via <code>-DryRun</code>, cria Ponto de
-            Restauração WMI e permite reversão completa por histórico JSON (<code>-Undo</code>).
+            limpeza profunda e blindagem de segurança em estações Windows 10 e 11 — funciona mesmo onde políticas bloqueiam
+            PowerShell ou Batch. Bloqueia telemetria e IA invasiva (Windows Recall, Copilot e Click-to-Do), aplica
+            <strong>hardening reversível de rede e protocolo SMB</strong> (Admin Shares, SMBv1, WDigest, LLMNR, NetBIOS, UAC/DEP),
+            suporta <code>-DryRun</code>, aloca <code>5%</code> de shadowstorage VSS com Ponto de Restauração WMI, corrige remoção
+            Appx/DISM/OneDrive/WinGet e grava logs seguros anti-<em>ReparsePoint</em> com rollback exato (<code>-Undo</code>).
           </p>
           <div class="project-tags">
             <span class="tag--highlight">C# / .NET 4.8 WPF</span>
             <span class="tag--highlight">Hardening SMB & UAC</span>
             <span>Zero Telemetria & Recall</span>
-            <span>Dry-Run & Rollback (-Undo)</span>
-            <span>PowerShell</span>
+            <span>Dry-Run, VSS & Rollback (-Undo)</span>
             <span>Administração Windows</span>
           </div>
           <div class="card-actions">
+            <button class="btn btn--outline btn-cert"
+              data-gallery="imgs/projetos/otimizador-windows/otim1.png,imgs/projetos/otimizador-windows/otim2.png,imgs/projetos/otimizador-windows/otim3.png,imgs/projetos/otimizador-windows/otim4.png">
+              <i class="fa-solid fa-images"></i> Ver Imagens
+            </button>
             <a href="https://github.com/raphael-c-martins/Otimizador-Windows-10-11" target="_blank" rel="noopener noreferrer"
               class="btn btn--outline">
               <i class="fa-brands fa-github"></i> GitHub
             </a>
+          </div>
+        </article>
+
+        <!-- 3. CONTROLE DE SELOS ELETRÔNICOS (Infra / Sistema Crítico) -->
+        <article class="project-card" data-category="web infra" data-reveal>
+          <div class="card-top-meta">
+            <span class="badge-cat badge-cat--corp">Ferramenta Corporativa</span>
+            <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
+          </div>
+          <h3 class="project-title">Controle de Selos Eletrônicos</h3>
+          <p class="project-subtitle">Sistema Crítico Multiplataforma para Estoque, Alocação e Auditoria</p>
+          <p class="project-desc">
+            Aplicação web multiplataforma (<strong>FastAPI + PostgreSQL 16</strong> atrás de proxy <strong>Caddy HTTPS</strong>)
+            criada para substituir planilha operacional crítica de controle de selos da CGJ-RJ. Realiza leitura estritamente
+            <strong>somente leitura (CIFS <code>ro</code>)</strong> de arquivos XML (<code>defusedxml</code>) com descarte de dados
+            pessoais na entrada (<strong>LGPD</strong>), alocação atômica FIFO sem sobreposição (<code>EXCLUDE USING gist</code>),
+            busca/CRM por funcionário, trilha de auditoria imutável e rotina de <strong>backup 3-2-1 criptografado (AES-256-GCM)</strong>
+            com checagem no <code>/health</code>.
+          </p>
+          <div class="project-tags">
+            <span class="tag--highlight">FastAPI & PostgreSQL 16</span>
+            <span class="tag--highlight">Caddy HTTPS & CIFS ro</span>
+            <span>XML / LGPD (defusedxml)</span>
+            <span>Backup 3-2-1 AES-256-GCM</span>
+            <span>Auditoria Imutável</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn--outline btn-cert"
+              data-gallery="imgs/projetos/controle-de-selos/selos1.png,imgs/projetos/controle-de-selos/selos2.png,imgs/projetos/controle-de-selos/selos3.png,imgs/projetos/controle-de-selos/selos4.png">
+              <i class="fa-solid fa-images"></i> Imagens de Demonstração
+            </button>
+          </div>
+        </article>
+
+        <!-- 4. ECOSSISTEMA ACTUM (Parceria / Infraestrutura) -->
+        <article class="project-card" data-category="infra" data-reveal>
+          <div class="card-top-meta">
+            <span class="badge-cat badge-cat--corp">Infra & Parceria</span>
+            <span class="badge-status"><i class="fa-solid fa-lock"></i> Interno (Parceria)</span>
+          </div>
+          <h3 class="project-title">Ecossistema Interno Actum</h3>
+          <p class="project-subtitle">Infraestrutura, HTTPS/GPO & Sustentação em Parceria com a Supervisão de TI</p>
+          <p class="project-desc">
+            Família de sistemas corporativos internos <strong>idealizada originalmente pelo meu supervisor de TI e desenvolvida em
+            parceria</strong>. Atuo na infraestrutura de produção, hardening e sustentação técnica: implantação de <strong>DNS interno</strong>,
+            proxy reverso <strong>Nginx com HTTPS (certificado SAN e HSTS)</strong> e <strong>GPO no Active Directory</strong> para
+            distribuição da CA raiz confiável; padronização de serviços Windows via <strong>NSSM</strong> (incluindo motor Python
+            embutido de documentos), scripts PowerShell de deploy/backup PostgreSQL, monitoramento <strong>RAID (iDRAC/Intel RST),
+            Hyper-V, Uranium Backup (RPO por perfil)</strong>, alertas SMTP e pipelines CI com <code>gitleaks</code>.
+          </p>
+          <div class="project-tags">
+            <span class="tag--highlight">Nginx HTTPS & GPO CA</span>
+            <span class="tag--highlight">DNS Interno & NSSM</span>
+            <span>Hyper-V & RAID (iDRAC)</span>
+            <span>Uranium Backup & RPO</span>
+            <span>PostgreSQL & PowerShell</span>
+            <span>CI/CD & Gitleaks</span>
+          </div>
+        </article>
+
+        <!-- 5. PROMOBOT (Linux 24/7 / SysAdmin) -->
+        <article class="project-card" data-category="infra" data-reveal>
+          <div class="card-top-meta">
+            <span class="badge-cat badge-cat--desktop">Linux & Automação</span>
+            <span class="badge-status"><i class="fa-solid fa-lock"></i> Produção 24/7</span>
+          </div>
+          <h3 class="project-title">PromoBot — Automação 24/7</h3>
+          <p class="project-subtitle">Operação Contínua em Ubuntu Server, systemd, Tailscale & PostgreSQL</p>
+          <p class="project-desc">
+            Bot multi-perfil de curadoria de ofertas mantido em produção 24/7 em VM <strong>Ubuntu Server (Proxmox VE)</strong>
+            gerenciada por dois serviços <strong><code>systemd</code></strong>. Conta com acesso administrativo remoto seguro via
+            <strong>Tailscale (VPN mesh)</strong>, scripts shell de deploy e rollback atômico com releases datadas, trava de instância
+            única, validações DNS anti-SSRF, failover automático entre APIs de IA (Gemini/Groq), migrations aditivas em
+            <strong>PostgreSQL (Supabase)</strong> e mais de <strong>780 testes automatizados</strong>.
+          </p>
+          <div class="project-tags">
+            <span class="tag--highlight">Ubuntu Server & systemd</span>
+            <span class="tag--highlight">Tailscale (VPN Mesh)</span>
+            <span>Deploy & Rollback Shell</span>
+            <span>Anti-SSRF & Failover IA</span>
+            <span>PostgreSQL (Supabase)</span>
+            <span>780+ Testes</span>
           </div>
         </article>
 
@@ -898,7 +997,7 @@
           <h3 class="project-title">How To Complete Dex</h3>
           <p class="project-subtitle">Guia Interativo para Completar a Pokédex (FireRed & LeafGreen)</p>
           <p class="project-desc">
-            Aplicação web desenvolvida para auxiliar jogadores de Pokémon a completarem 100% da Pokédex de forma visual e intuitiva, sem depender de guias longos em texto. A princípio, o projeto cobre os jogos Pokémon FireRed e LeafGreen (ainda não finalizado, em desenvolvimento ativo), com a pretensão de expandir a cobertura para todos os jogos da franquia no futuro. Traz um mapa interativo com zoom suave para consulta rápida de encontros por rota, controle visual de capturas, sincronização de progresso na nuvem via Supabase e uma área restrita a administradores com editor visual e ferramenta de balde de tinta (Canvas API) para limpar imagens e implementar novas seções do mapa.
+            Aplicação web desenvolvida para auxiliar jogadores de Pokémon a completarem 100% da Pokédex de forma visual e intuitiva, sem depender de guias longos em texto. Abrange os jogos <strong>FireRed/LeafGreen (Kanto/Sevii)</strong> e <strong>Ruby/Sapphire/Emerald (Hoenn, 78 localidades)</strong>, com seletor multi-geração, conquistas, autenticação via <strong>login Google e recuperação de senha</strong>, sincronização na nuvem (Supabase/Neon), <code>tsconfig strict</code>, auditoria <code>AUD-26–29</code> e área administrativa com editor visual e ferramenta de balde de tinta (Canvas API).
           </p>
           <div class="project-tags">
             <span class="tag--highlight">React 19</span>
@@ -932,10 +1031,11 @@
           <p class="project-desc">
             Aplicação web full-stack desenvolvida em <strong>Python (FastAPI) e Vanilla JS SPA</strong> que unificou os antigos
             projetos <em>MediaDownloader Pro</em> e <em>FrameStudio PRO</em> em um único workspace modular e <strong>100% livre de
-            anúncios, pop-ups ou rastreadores</strong>. Permite baixar vídeos e áudios com acompanhamento em tempo real via
-            <strong>Server-Sent Events (SSE)</strong> e recorte de trechos (<code>yt-dlp</code> e <code>FFmpeg</code>), navegar quadro a
-            quadro em vídeos locais com extração em resolução nativa máxima sem perda (<strong>OpenCV e PyAV</strong>), manter
-            histórico persistente em SQLite e operar isoladamente em <code>127.0.0.1</code> com proteções anti-SSRF e anti-CSRF.
+            anúncios, pop-ups ou rastreadores</strong>. Permite baixar vídeos, fotos e carrosséis (incluindo correções de Instagram) com
+            acompanhamento em tempo real via <strong>SSE</strong> (<code>yt-dlp</code> e <code>FFmpeg</code>), navegar quadro a quadro com
+            extração em resolução nativa (<strong>OpenCV/PyAV</strong>), aplicar <strong>desfoque de placa com rastreamento</strong>,
+            tratar fotos <code>.HEIC</code>/EXIF com recorte <code>4:5</code> por ponto focal, suíte <strong>Playwright E2E</strong> e
+            isolamento em <code>127.0.0.1</code> com proteções anti-SSRF e anti-CSRF.
           </p>
           <div class="project-tags">
             <span class="tag--highlight">Python & FastAPI</span>
@@ -991,8 +1091,9 @@
           <p class="project-subtitle">Bloco de Notas e Gestão de Tarefas para Desenvolvedores</p>
           <p class="project-desc">
             Aplicativo web para organização pessoal de desenvolvedores, reunindo anotações técnicas, documentações de projetos e tarefas
-            diárias em um só lugar. Conta com editor de texto rico com suporte a blocos de código, login com dados salvos na nuvem
-            e um assistente de inteligência artificial integrado para ajudar a resumir notas e organizar pendências.
+            diárias em um só lugar (atualizado para <strong>Next.js 16.4.2</strong>). Conta com editor de texto rico com blocos de código,
+            <strong>arquivamento de projetos</strong>, sino de lembretes por inatividade, relogin em modal sem perder alterações, login na
+            nuvem e assistente de inteligência artificial integrado para resumir notas e organizar pendências.
           </p>
           <div class="project-tags">
             <span class="tag--highlight">Next.js 16</span>
@@ -1048,14 +1149,14 @@
           <h3 class="project-title">I Love Security</h3>
           <p class="project-subtitle">Edição e Processamento Seguro de Documentos Offline</p>
           <p class="project-desc">
-            Inspirado no <em>iLovePDF</em> — a maior referência mundial do segmento —, o projeto foi desenvolvido como uma alternativa soberana para quem busca controle total sobre seus arquivos. Embora grandes serviços em nuvem sigam normativas rigorosas como LGPD e ISO 27001, o I Love Security elimina na raiz qualquer risco de vazamento de dados (<em>data leak</em>) ao executar <strong>100% localmente no hardware da própria máquina</strong>, sendo ideal para ambientes corporativos com alto fluxo documental. Reúne organizador visual de páginas em PDF, removedor de fundo de imagens com IA local offline e compressor de arquivos de alta performance.
+            Inspirado no <em>iLovePDF</em>, o projeto foi desenvolvido como uma alternativa soberana para quem busca controle total sobre seus arquivos, executando <strong>100% localmente no hardware da própria máquina</strong> (<em>Zero Data Leak</em>). Além do organizador visual de páginas PDF/TIF, compressor e removedor de fundo com IA offline, reúne agora conversão para <strong>PDF/A</strong>, <strong>criptografia AES-256</strong>, marca d'água, limpeza de metadados, achatamento de PDF, suporte a <strong>BigTIFF até 4 GB</strong> e guia de implantação <strong>HTTPS on-premise via GPO</strong>.
           </p>
           <div class="project-tags">
             <span class="tag--highlight">Python & FastAPI</span>
+            <span class="tag--highlight">PDF/A & AES-256</span>
             <span>IA Local (Zero Leak)</span>
-            <span>100% Local (Anti-Data Leak)</span>
-            <span>Manipulação PDF</span>
-            <span>Soberania de Dados</span>
+            <span>BigTIFF até 4 GB</span>
+            <span>HTTPS on-premise & GPO</span>
             <span>Vanilla JS & Canvas</span>
           </div>
           <div class="card-actions">
@@ -1126,8 +1227,8 @@
           <p class="project-subtitle">Página Comemorativa Interativa com Carta Animada em 3D</p>
           <p class="project-desc">
             Página interativa criada como um presente virtual para datas especiais. Traz um envelope animado em 3D que se abre na tela
-            para revelar uma carta personalizada, música de fundo tocando suavemente, partículas decorativas flutuando no fundo e uma
-            galeria para ver fotos marcantes.
+            para revelar uma carta personalizada, música de fundo com <strong>controle de volume e player compacto mobile</strong>,
+            partículas decorativas, animações com <strong>motion tokens</strong> e galeria para fotos marcantes.
           </p>
           <div class="project-tags">
             <span class="tag--highlight">CSS 3D Animations</span>
@@ -1147,6 +1248,87 @@
             </a>
           </div>
         </article>
+
+        <!-- 15. CORCEL-VISUALIZER-3D (Local / WebGL PBR 3D) -->
+        <article class="project-card" data-category="web" data-reveal>
+          <div class="card-top-meta">
+            <span class="badge-cat badge-cat--web">Web App Local</span>
+            <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
+          </div>
+          <h3 class="project-title">Corcel-Visualizer-3D</h3>
+          <p class="project-subtitle">Visualizador WebGL PBR 3D e Acervo de Restauração Automotiva</p>
+          <p class="project-desc">
+            Aplicação local (<strong>Python/FastAPI + SQLite + WebGL PBR</strong>) desenvolvida para apoiar a restauração de um
+            Ford Corcel II L 1979. Conta com showroom 3D procedural em tempo real (ângulos de câmera, raio-X e estado das peças),
+            <strong>pranchas interativas com 78 regiões mapeadas</strong>, linha do tempo, ficha técnica, Kanban de compras e upload
+            local seguro de documentos (validação de <em>magic bytes</em>, SHA-256 e servidor restrito a <code>127.0.0.1</code>).
+          </p>
+          <div class="project-tags">
+            <span class="tag--highlight">WebGL PBR 3D</span>
+            <span class="tag--highlight">Python & FastAPI</span>
+            <span>SQLite</span>
+            <span>78 Regiões CAD</span>
+            <span>Segurança Local & SHA-256</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn--outline btn-cert"
+              data-gallery="imgs/projetos/corcel-visualizer-3d/corcel1.png,imgs/projetos/corcel-visualizer-3d/corcel2.png,imgs/projetos/corcel-visualizer-3d/corcel3.png">
+              <i class="fa-solid fa-images"></i> Ver Imagens
+            </button>
+          </div>
+        </article>
+
+        <!-- 16. PKHUNT AUXILIAR (Local / SQLite FTS5) -->
+        <article class="project-card" data-category="web" data-reveal>
+          <div class="card-top-meta">
+            <span class="badge-cat badge-cat--web">Web App Local</span>
+            <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
+          </div>
+          <h3 class="project-title">PKHunt Auxiliar</h3>
+          <p class="project-subtitle">Assistente Local com Crawler Ético e Busca FTS5 em Wiki Pública</p>
+          <p class="project-desc">
+            Ferramenta local (<strong>Python/FastAPI + SQLite FTS5</strong>) sem automação do jogo que lê apenas a wiki pública
+            permitida no <code>robots.txt</code>, gera catálogos pesquisáveis de itens e regiões, importa/exporta perfis em JSON
+            com validação estrita Pydantic (<code>extra="forbid"</code>) e gera recomendações de progressão operando isoladamente
+            em <code>127.0.0.1</code>.
+          </p>
+          <div class="project-tags">
+            <span class="tag--highlight">Python & FastAPI</span>
+            <span class="tag--highlight">SQLite FTS5</span>
+            <span>Crawler de Wiki</span>
+            <span>Pydantic Estrito</span>
+            <span>100% Local</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn--outline btn-cert"
+              data-gallery="imgs/projetos/pkhunt-auxiliar/pkhunt1.png">
+              <i class="fa-solid fa-images"></i> Ver Imagem
+            </button>
+          </div>
+        </article>
+
+        <!-- 17. BOT AUXILIAR RELÍQUIAS (Orquestração Multi-Agente) -->
+        <article class="project-card" data-category="qa" data-reveal>
+          <div class="card-top-meta">
+            <span class="badge-cat badge-cat--qa">Automação & Agentes</span>
+            <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
+          </div>
+          <h3 class="project-title">Bot Auxiliar Relíquias</h3>
+          <p class="project-subtitle">Esteira Editorial Multi-Agente com OpenBot, Canva e Notion</p>
+          <p class="project-desc">
+            Base documental e operacional que coordena <strong>4 agentes especializados</strong> (curadoria guiada, montagem no
+            Canva em formato <code>4:5</code>, legenda/catalogação no Notion e revisão) para reduzir retrabalho na produção de
+            conteúdo do projeto <em>Relíquias Itaboraí</em>. Inclui validação estrutural automática dos documentos e busca de
+            segredos (<code>gitleaks</code>) no GitHub Actions.
+          </p>
+          <div class="project-tags">
+            <span class="tag--qa">OpenBot Multi-Agente</span>
+            <span class="tag--qa">MCP (Canva & Notion)</span>
+            <span>CI/CD & Gitleaks</span>
+            <span>Automação Editorial</span>
+          </div>
+        </article>
+
 
       </div>
     </div>

@@ -8,6 +8,18 @@ Este documento atua como diário de bordo e central de auditoria arquitetural do
 
 ## 🚀 Entregas e Evolução
 
+### [2026-12-23] - Reorientação do Currículo PDF (Suporte/SysAdmin), Correções & Expansão da Vitrine (11 → 17 Projetos)
+- **Decisão:** Reorientar o currículo em PDF (`docs/Curriculo-Raphael-C-Martins.pdf`) para vagas de **Analista de Suporte Técnico / Administrador de Sistemas (SysAdmin)**, corrigir divergências de datas/versões encontradas na auditoria entre outubro e dezembro de 2026, e expandir a vitrine web (`11 → 17` projetos, mantendo 6 linhas completas de 3 colunas sem espaços órfãos) com capturas 100% fictícias geradas em ambientes locais isolados (`127.0.0.1` + `%TEMP%`).
+- **Execução — Currículo em PDF (2 páginas A4, Chrome Headless):**
+  - Removidos parênteses do nome, corrigidos `Ciência da Computação`, `Cartório do 2º Ofício` e datas invertidas (`Segurança da Informação 80h`: `Mai/2024`, `HTML5 & Web Design 40h`: `Jul/2024`, `Santander #2`: `Jan/2025`, `Bradesco`: `Out/2026`).
+  - Adicionada progressão interna (`Auxiliar de Cartório no Setor de TI` `Jun 2025 – Atual` e `Estagiário de TI` `Set 2024 – Mai 2025`), `CNH Cat. B`, cursos de Hardware/IBSEC/Excel, idiomas em **Avançado** (Inglês/Espanhol) conforme solicitado e créditos profissionais de parceria com a supervisão de TI no ecossistema interno **Actum**.
+  - Projetos destacados no PDF reorientados para Infra/Segurança/Operação: *Suíte de Ferramentas Web*, *Otimizador v15.1.4*, *I Love Security*, *Controle de Selos Eletrônicos* e *PromoBot (Linux/systemd/Tailscale)*.
+  - Validação: leitura linear compatível com ATS, `0` caracteres corrompidos, `6` links clicáveis e zero vazamento de IPs, hostnames ou credenciais internas.
+- **Execução — Site (`index.html`), Capturas Fictícias e `README.md`:**
+  - **Correções e atualizações nos cards existentes:** *Santander* (`out 2024` → `jan 2025`), *Bradesco* (`out 2026`), *Otimizador* (`v15.1.3` → `v15.1.4` + galeria demo com 4 telas sanitizadas), *Suíte de Ferramentas Web* (BitLocker via `Schedule.Service COM`, CIFS/`autofs`, WinRM/DPAPI, hardening `AUD-01–26` e 390+ testes), *I Love Security* (PDF/A, AES-256, marca d'água, BigTIFF 4 GB, HTTPS/GPO + `ils1.png` atualizada exibindo todas as 14 ferramentas), *How To Complete Dex* (Hoenn, login Google, `tsconfig strict`), *Media Studio* (desfoque de placa, `.HEIC`/EXIF, Instagram, E2E), *DevPad* (`Next.js 16.4.2`, arquivamento, lembretes) e *Interactive Anniversary Template* (volume, player mobile, motion tokens).
+  - **Novos cards (6):** *Controle de Selos Eletrônicos* (4 telas mockadas em `%TEMP%` com dados fictícios), *Ecossistema Interno Actum* (parceria com supervisão de TI — sem telas internas nem IPs), *PromoBot — Automação 24/7* (`systemd` + Tailscale + rollback), *Corcel-Visualizer-3D* (telas sanitizadas com placa substituída por `DEMO-79`/borrada), *PKHunt Auxiliar* (`pkhunt1.png` em DB temporário vazio) e *Bot Auxiliar Relíquias*.
+  - **Contadores e Experiência/Habilidades:** Hero e filtros recalculados (`all: 17`, `web: 11`, `qa: 2`, `desktop: 1`, `infra: 5`); adicionados `Hyper-V`, `DNS interno`, `Nginx/Caddy HTTPS`, `NSSM`/`systemd`, `Tailscale`, `BitLocker`, `WinRM/DPAPI`, `CIFS/autofs`, `Uranium Backup`, `iDRAC/Intel RST`, `PowerShell/Bash` e `Gitleaks`.
+
 ### [2026-11-17] - Atualização das Capturas da Suíte de Ferramentas Web (13 Telas · Pacotes A e B)
 - **Decisão:** Renovação completa da galeria da **Suíte de Ferramentas Web** (`suite1.png`–`suite13.png` em `1920x1080`) com ambiente simulado em `%TEMP%` a partir do bundle `v2.3.0` (`afb352b`) e dados 100% fictícios, destacando os novos recursos visuais entregues nos **Pacotes A e B de UI/UX**.
 - **Execução:**
