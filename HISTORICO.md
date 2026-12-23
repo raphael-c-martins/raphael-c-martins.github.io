@@ -8,17 +8,18 @@ Este documento atua como diário de bordo e central de auditoria arquitetural do
 
 ## 🚀 Entregas e Evolução
 
-### [2026-12-23] - Refinamento da Vitrine (17 → 14 Projetos) e Padronização "bot" → "agente"
-- **Decisão:** Remoção temporária dos 3 cards secundários/pessoais (*Corcel-Visualizer-3D*, *PKHunt Auxiliar* e *Bot Auxiliar Relíquias*) e substituição das exibições públicas de "bot"/"chatbot" por "agente" no site e no currículo em PDF.
+### [2026-12-23] - Refinamento da Vitrine (17 → 13 Projetos) e Padronização "bot" → "agente" (PR #4 · `f4dc7bb`)
+- **Decisão:** Remoção de 4 cards secundários/sobrepostos (*Corcel-Visualizer-3D*, *PKHunt Auxiliar*, *Bot Auxiliar Relíquias* e *Controle de Selos Eletrônicos*, este último integrado e evoluído no `Actum TI`), substituição das exibições públicas de "bot"/"chatbot" por "agente" no site e no currículo em PDF, reordenação estratégica da página e copy em linguagem simples.
 - **Execução:**
-  - Removidos os 3 cards de `index.html`, suas linhas em `README.md` e as pastas `imgs/projetos/corcel-visualizer-3d/` e `imgs/projetos/pkhunt-auxiliar/`, mantendo a grade desktop simétrica em **`5×3` (14 projetos, 15 células)**.
-  - Contadores recalculados: `all: 14`, `web: 9`, `qa: 1`, `desktop: 1`, `infra: 5`.
+  - Removidos os 4 cards de `index.html`, suas linhas em `README.md` e as pastas `imgs/projetos/corcel-visualizer-3d/`, `imgs/projetos/pkhunt-auxiliar/` e `imgs/projetos/controle-de-selos/`, reorganizando a vitrine desktop em grade `repeat(6, 1fr)` intercalando cards full-width (*Suíte* e *Actum*) com linhas de 3 cards e fechando em par `50%/50%` (13 projetos).
+  - Contadores recalculados: `all: 13`, `web: 9`, `qa: 1`, `desktop: 1`, `infra: 4`.
   - Termos padronizados em `index.html`, `README.md` e `docs/Curriculo-Raphael-C-Martins.pdf`: `PromoBot` → **`PromoAgent`**, `BugSync Bot` → **`BugSync — Agente QA`**, `Chatbot / Assistente IA` → **`Assistente IA`**, `bots` → **`agentes`**.
   - Refinamento visual da Página 2 do PDF: removidas as etiquetas (*tags*) laterais dos projetos, substituído *Controle de Selos Eletrônicos* por *Ecossistema Interno Actum* (parceria com a supervisão de TI) e removidas referências a `Caddy` no PDF.
   - **Remoção das imagens do Actum e copy humanizada nos 13 cards (`index.html`, `README.md`):** excluída `imgs/projetos/actum/` (card do Actum sem capturas internas) e reescritos todos os 13 cards em linguagem direta e natural, sem excesso de jargões técnicos, negritos ou tags inline; `Suíte` e `Actum` mantêm os 3 pilares resumidos sem o painel extra de detalhes.
   - **Ritmo visual alternado (`index.html`, `css/style.css?v=31`):** intercalada a linha de 3 cards (*Otimizador*, *PromoAgent*, *How To Complete Dex*) entre os cards de largura total (*Suíte* na linha 1 e *Actum* na linha 3), e aplicado `white-space: nowrap` + `height: 40px` em `.card-actions .btn` para evitar quebra em `Acessar Online`.
   - **Reordenação estratégica da página (`index.html`):** seção **Projetos** e link na barra de navegação movidos para logo após **Experiência** (`Sobre → Experiência → Projetos → Formação → Habilidades → Cursos → Contato`), com classes `section` / `section--alt` re-alternadas para preservar contraste entre bandas.
   - **Posicionamento na Hero (`index.html`, `css/style.css?v=32`):** resumo reescrito em tom natural deixando clara a abertura a novas oportunidades, adição de selo discreto clicável (`Aberto a propostas · Suporte, Infra & SysAdmin`) apontando para `#contato` e ajuste do 3º card de métrica para `Windows & Linux`.
+  - **Publicação e QA:** Issue `#3` fechada via **PR `#4`** (squash-merge `f4dc7bb`), `CI` (`51397552388`) e `pages-build-deployment` (`51397549866`) concluídos com sucesso. Validado com `62/62` assets e Playwright MCP em desktop (`1920x1080`, claro/escuro) e mobile (`390x844`) sem erros de console.
 
 ### [2026-12-23] - Reorientação do Currículo PDF (Suporte/SysAdmin), Correções & Expansão da Vitrine (11 → 17 Projetos)
 - **Decisão:** Reorientar o currículo em PDF (`docs/Curriculo-Raphael-C-Martins.pdf`) para vagas de **Analista de Suporte Técnico / Administrador de Sistemas (SysAdmin)**, corrigir divergências de datas/versões encontradas na auditoria entre outubro e dezembro de 2026, e expandir a vitrine web (`11 → 17` projetos, mantendo 6 linhas completas de 3 colunas sem espaços órfãos) com capturas 100% fictícias geradas em ambientes locais isolados (`127.0.0.1` + `%TEMP%`).
