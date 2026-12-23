@@ -8,6 +8,13 @@ Este documento atua como diário de bordo e central de auditoria arquitetural do
 
 ## 🚀 Entregas e Evolução
 
+### [2026-12-23] - Refinamento da Vitrine (17 → 14 Projetos) e Padronização "bot" → "agente"
+- **Decisão:** Remoção temporária dos 3 cards secundários/pessoais (*Corcel-Visualizer-3D*, *PKHunt Auxiliar* e *Bot Auxiliar Relíquias*) e substituição das exibições públicas de "bot"/"chatbot" por "agente" no site e no currículo em PDF.
+- **Execução:**
+  - Removidos os 3 cards de `index.html`, suas linhas em `README.md` e as pastas `imgs/projetos/corcel-visualizer-3d/` e `imgs/projetos/pkhunt-auxiliar/`, mantendo a grade desktop simétrica em **`5×3` (14 projetos, 15 células)**.
+  - Contadores recalculados: `all: 14`, `web: 9`, `qa: 1`, `desktop: 1`, `infra: 5`.
+  - Termos padronizados em `index.html`, `README.md` e `docs/Curriculo-Raphael-C-Martins.pdf`: `PromoBot` → **`PromoAgent`**, `BugSync Bot` → **`BugSync — Agente QA`**, `Chatbot / Assistente IA` → **`Assistente IA`**, `bots` → **`agentes`**.
+
 ### [2026-12-23] - Reorientação do Currículo PDF (Suporte/SysAdmin), Correções & Expansão da Vitrine (11 → 17 Projetos)
 - **Decisão:** Reorientar o currículo em PDF (`docs/Curriculo-Raphael-C-Martins.pdf`) para vagas de **Analista de Suporte Técnico / Administrador de Sistemas (SysAdmin)**, corrigir divergências de datas/versões encontradas na auditoria entre outubro e dezembro de 2026, e expandir a vitrine web (`11 → 17` projetos, mantendo 6 linhas completas de 3 colunas sem espaços órfãos) com capturas 100% fictícias geradas em ambientes locais isolados (`127.0.0.1` + `%TEMP%`).
 - **Execução — Currículo em PDF (2 páginas A4, Chrome Headless):**

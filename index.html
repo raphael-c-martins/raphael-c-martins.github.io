@@ -134,7 +134,7 @@
           <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Currículo (PDF)
         </a>
         <a href="#projetos" id="btn-projetos" class="btn btn--primary">
-          <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Explorar Projetos (17)
+          <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Explorar Projetos (14)
         </a>
         <a href="#contato" id="btn-contato" class="btn btn--outline">
           <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Vamos Conversar
@@ -163,7 +163,7 @@
       <!-- Métricas Executivas de Impacto -->
       <div class="hero-stats" data-reveal>
         <div class="hero-stat-card">
-          <span class="hero-stat-num" data-count="17">17</span>
+          <span class="hero-stat-num" data-count="14">14</span>
           <span class="hero-stat-label">Projetos Construídos</span>
         </div>
         <div class="hero-stat-card">
@@ -352,7 +352,7 @@
             <ul class="timeline-duties">
               <li><strong>Montagem & Consultoria de Hardware:</strong> Montagem completa de computadores sob medida para alto desempenho e produtividade corporativa, aliada a consultoria técnica em compatibilidade de peças e otimização de custo-benefício.</li>
               <li><strong>Manutenção Preventiva & Diagnóstico:</strong> Limpeza química de componentes, substituição de interface térmica, otimização de fluxo de ar e diagnóstico com ferramentas de estresse, integridade de disco (SMART) e recuperação de SO.</li>
-              <li><strong>Automação & Scripts sob Demanda:</strong> Desenvolvimento de scripts personalizados em Python e utilitários sob demanda para clientes, automatizando processos manuais e monitoramento de dados externos (como web scrapers e bots de notificação em tempo real, a exemplo de rastreamento de preços de itens de CS/Steam).</li>
+              <li><strong>Automação & Scripts sob Demanda:</strong> Desenvolvimento de scripts personalizados em Python e utilitários sob demanda para clientes, automatizando processos manuais e monitoramento de dados externos (como web scrapers e agentes de notificação em tempo real, a exemplo de rastreamento de preços de itens de CS/Steam).</li>
               <li><strong>Criação de Websites & Templates Personalizados:</strong> Desenvolvimento de websites, landing pages e páginas interativas sob medida para demandas específicas de clientes (como o <em>Interactive Anniversary Template</em> com animações 3D imersivas e áudio integrado).</li>
             </ul>
             <div class="timeline-tags">
@@ -824,9 +824,9 @@
 
       <!-- Abas de Filtros de Categoria -->
       <div class="filter-tabs" data-reveal role="tablist" aria-label="Filtrar projetos por categoria">
-        <button class="filter-btn active" data-filter="all">Todos <span class="filter-count">17</span></button>
-        <button class="filter-btn" data-filter="web">Web Applications <span class="filter-count">11</span></button>
-        <button class="filter-btn" data-filter="qa">QA & Automação <span class="filter-count">2</span></button>
+        <button class="filter-btn active" data-filter="all">Todos <span class="filter-count">14</span></button>
+        <button class="filter-btn" data-filter="web">Web Applications <span class="filter-count">9</span></button>
+        <button class="filter-btn" data-filter="qa">QA & Automação <span class="filter-count">1</span></button>
         <button class="filter-btn" data-filter="desktop">Desktop & Mídia <span class="filter-count">1</span></button>
         <button class="filter-btn" data-filter="infra">Infra & Hardening <span class="filter-count">5</span></button>
       </div>
@@ -840,7 +840,7 @@
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
           </div>
           <h3 class="project-title">Suíte de Ferramentas Web (Hub Operacional)</h3>
-          <p class="project-subtitle">Plataforma Integrada de Gestão de TI, Auditoria 24/7 & Chatbot Assistente IA</p>
+          <p class="project-subtitle">Plataforma Integrada de Gestão de TI, Auditoria 24/7 & Assistente IA</p>
           <div class="project-desc">
             <p>
               Plataforma corporativa full-stack desenvolvida para centralizar, automatizar e sustentar toda a operação de TI e infraestrutura do 2º Ofício de Itaboraí, rodando em produção 24/7 em máquina virtual dedicada (Ubuntu Server) orquestrada em Proxmox VE com arquitetura assíncrona desacoplada (FastAPI e React).
@@ -849,7 +849,7 @@
               A coleta e ingestão distribuída de dados e telemetria de todo o parque de máquinas é viabilizada por meio de <strong>Políticas de Grupo (GPOs) customizadas, criadas e configuradas de forma autônoma no Active Directory</strong> (orquestrando scripts de coleta, inventário e parâmetros de auditoria). A partir dessa esteira, o sistema reúne módulos vitais de governança e suporte diário: <strong>auditoria em tempo real de logons do Active Directory</strong> em mais de 60 estações de trabalho para rastreabilidade de acessos e detecção de contas bloqueadas; <strong>auditoria contínua de File System 24/7</strong> via WinRM com monitoramento de criação, alteração e deleção de arquivos críticos (SACL 4660/4663), gravação atômica diária e auto-recuperação (backfill); <strong>inventário automatizado de hardware e software</strong> do parque de máquinas com painel gráfico e modal interativo de alertas (<em>Crítico</em>, <em>Inativo</em>, <em>Segurança/AD</em> e <em>MAC Duplicado</em>), filtros clicáveis e monitoramento remoto de saúde SMART e arranjos RAID dos servidores; além do <strong>Visualizador de Processos</strong> para inspeção em tempo real de estações autorizadas da rede com preservação de evidências em JSON/CSV.
             </p>
             <p>
-              Conta também com <strong>coletor e painel de conformidade BitLocker</strong> agendado via <code>Schedule.Service COM</code> (sem salvar senhas), <strong>resiliência pós-queda de energia em montagens CIFS/<code>autofs</code></strong> e ponte segura <strong>WinRM com DPAPI <code>LocalMachine</code></strong>; endurecimento de segurança auditado (<strong>AUD-01 a AUD-26</strong>: anti-DNS-rebinding, cookies <code>HttpOnly</code>, validação estrita Pydantic e mais de <strong>390 testes automatizados</strong>). Além disso, traz um <strong>Chatbot / Assistente IA integrado</strong> acessível em todas as telas e <strong>Command Palette (<code>Ctrl+K</code>)</strong> para navegação imediata, desenvolvido com Google Gemini Flash e roteador local <em>Zero-Token Fast Path</em> (respostas instantâneas a 0ms) em modo seguro (Read-Only) para consultar histórico de logins de usuários e checar disponibilidade de servidores; além de comparador lado a lado e exclusão em lote de documentos <strong>.TIFF/PDF</strong> processados em memória (PyMuPDF), gerador/leitor de QR Code, módulo de scripts e automações (Scraper, Auditoria RGI e Renomeação em lote), testador interativo de hardware e streaming de logs via WebSockets ao vivo.
+              Conta também com <strong>coletor e painel de conformidade BitLocker</strong> agendado via <code>Schedule.Service COM</code> (sem salvar senhas), <strong>resiliência pós-queda de energia em montagens CIFS/<code>autofs</code></strong> e ponte segura <strong>WinRM com DPAPI <code>LocalMachine</code></strong>; endurecimento de segurança auditado (<strong>AUD-01 a AUD-26</strong>: anti-DNS-rebinding, cookies <code>HttpOnly</code>, validação estrita Pydantic e mais de <strong>390 testes automatizados</strong>). Além disso, traz um <strong>Assistente IA integrado</strong> acessível em todas as telas e <strong>Command Palette (<code>Ctrl+K</code>)</strong> para navegação imediata, desenvolvido com Google Gemini Flash e roteador local <em>Zero-Token Fast Path</em> (respostas instantâneas a 0ms) em modo seguro (Read-Only) para consultar histórico de logins de usuários e checar disponibilidade de servidores; além de comparador lado a lado e exclusão em lote de documentos <strong>.TIFF/PDF</strong> processados em memória (PyMuPDF), gerador/leitor de QR Code, módulo de scripts e automações (Scraper, Auditoria RGI e Renomeação em lote), testador interativo de hardware e streaming de logs via WebSockets ao vivo.
             </p>
           </div>
           <div class="project-tags">
@@ -860,7 +860,7 @@
             <span>Auditoria Contínua 24/7</span>
             <span>Monitoramento SRE & RAID</span>
             <span>Visualizador de Processos</span>
-            <span>Chatbot IA Read-Only</span>
+            <span>Assistente IA Read-Only</span>
             <span>Hardening & 390+ Testes</span>
           </div>
           <div class="card-actions">
@@ -963,16 +963,16 @@
           </div>
         </article>
 
-        <!-- 5. PROMOBOT (Linux 24/7 / SysAdmin) -->
+        <!-- 5. PROMOAGENT (Linux 24/7 / SysAdmin) -->
         <article class="project-card" data-category="infra" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--desktop">Linux & Automação</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Produção 24/7</span>
           </div>
-          <h3 class="project-title">PromoBot — Automação 24/7</h3>
+          <h3 class="project-title">PromoAgent — Automação 24/7</h3>
           <p class="project-subtitle">Operação Contínua em Ubuntu Server, systemd, Tailscale & PostgreSQL</p>
           <p class="project-desc">
-            Bot multi-perfil de curadoria de ofertas mantido em produção 24/7 em VM <strong>Ubuntu Server (Proxmox VE)</strong>
+            Agente multi-perfil de curadoria de ofertas mantido em produção 24/7 em VM <strong>Ubuntu Server (Proxmox VE)</strong>
             gerenciada por dois serviços <strong><code>systemd</code></strong>. Conta com acesso administrativo remoto seguro via
             <strong>Tailscale (VPN mesh)</strong>, scripts shell de deploy e rollback atômico com releases datadas, trava de instância
             única, validações DNS anti-SSRF, failover automático entre APIs de IA (Gemini/Groq), migrations aditivas em
@@ -1058,16 +1058,16 @@
           </div>
         </article>
 
-        <!-- 5. BUGSYNC BOT (QA & Confiabilidade / Destaque QA) -->
+        <!-- 9. BUGSYNC (QA & Confiabilidade / Destaque QA) -->
         <article class="project-card project-card--qa" data-category="qa" data-reveal>
           <div class="card-top-meta">
             <span class="badge-cat badge-cat--qa">QA & Confiabilidade</span>
             <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
           </div>
-          <h3 class="project-title">BugSync Bot</h3>
-          <p class="project-subtitle">Bot de Discord para Registro e Gestão de Testes de QA</p>
+          <h3 class="project-title">BugSync — Agente QA</h3>
+          <p class="project-subtitle">Agente para Discord de Registro e Gestão de Testes de QA</p>
           <p class="project-desc">
-            Bot em Python que conecta o chat de equipes de tecnologia diretamente a uma planilha de controle de testes no Google
+            Agente em Python que conecta o chat de equipes de tecnologia diretamente a uma planilha de controle de testes no Google
             Sheets. Pelo próprio Discord, quem está testando pode registrar falhas por janelas modais simples, consultar o status
             de bugs por comandos rápidos e receber avisos automáticos com o resumo diário dos testes realizados.
           </p>
@@ -1248,87 +1248,6 @@
             </a>
           </div>
         </article>
-
-        <!-- 15. CORCEL-VISUALIZER-3D (Local / WebGL PBR 3D) -->
-        <article class="project-card" data-category="web" data-reveal>
-          <div class="card-top-meta">
-            <span class="badge-cat badge-cat--web">Web App Local</span>
-            <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
-          </div>
-          <h3 class="project-title">Corcel-Visualizer-3D</h3>
-          <p class="project-subtitle">Visualizador WebGL PBR 3D e Acervo de Restauração Automotiva</p>
-          <p class="project-desc">
-            Aplicação local (<strong>Python/FastAPI + SQLite + WebGL PBR</strong>) desenvolvida para apoiar a restauração de um
-            Ford Corcel II L 1979. Conta com showroom 3D procedural em tempo real (ângulos de câmera, raio-X e estado das peças),
-            <strong>pranchas interativas com 78 regiões mapeadas</strong>, linha do tempo, ficha técnica, Kanban de compras e upload
-            local seguro de documentos (validação de <em>magic bytes</em>, SHA-256 e servidor restrito a <code>127.0.0.1</code>).
-          </p>
-          <div class="project-tags">
-            <span class="tag--highlight">WebGL PBR 3D</span>
-            <span class="tag--highlight">Python & FastAPI</span>
-            <span>SQLite</span>
-            <span>78 Regiões CAD</span>
-            <span>Segurança Local & SHA-256</span>
-          </div>
-          <div class="card-actions">
-            <button class="btn btn--outline btn-cert"
-              data-gallery="imgs/projetos/corcel-visualizer-3d/corcel1.png,imgs/projetos/corcel-visualizer-3d/corcel2.png,imgs/projetos/corcel-visualizer-3d/corcel3.png">
-              <i class="fa-solid fa-images"></i> Ver Imagens
-            </button>
-          </div>
-        </article>
-
-        <!-- 16. PKHUNT AUXILIAR (Local / SQLite FTS5) -->
-        <article class="project-card" data-category="web" data-reveal>
-          <div class="card-top-meta">
-            <span class="badge-cat badge-cat--web">Web App Local</span>
-            <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
-          </div>
-          <h3 class="project-title">PKHunt Auxiliar</h3>
-          <p class="project-subtitle">Assistente Local com Crawler Ético e Busca FTS5 em Wiki Pública</p>
-          <p class="project-desc">
-            Ferramenta local (<strong>Python/FastAPI + SQLite FTS5</strong>) sem automação do jogo que lê apenas a wiki pública
-            permitida no <code>robots.txt</code>, gera catálogos pesquisáveis de itens e regiões, importa/exporta perfis em JSON
-            com validação estrita Pydantic (<code>extra="forbid"</code>) e gera recomendações de progressão operando isoladamente
-            em <code>127.0.0.1</code>.
-          </p>
-          <div class="project-tags">
-            <span class="tag--highlight">Python & FastAPI</span>
-            <span class="tag--highlight">SQLite FTS5</span>
-            <span>Crawler de Wiki</span>
-            <span>Pydantic Estrito</span>
-            <span>100% Local</span>
-          </div>
-          <div class="card-actions">
-            <button class="btn btn--outline btn-cert"
-              data-gallery="imgs/projetos/pkhunt-auxiliar/pkhunt1.png">
-              <i class="fa-solid fa-images"></i> Ver Imagem
-            </button>
-          </div>
-        </article>
-
-        <!-- 17. BOT AUXILIAR RELÍQUIAS (Orquestração Multi-Agente) -->
-        <article class="project-card" data-category="qa" data-reveal>
-          <div class="card-top-meta">
-            <span class="badge-cat badge-cat--qa">Automação & Agentes</span>
-            <span class="badge-status"><i class="fa-solid fa-lock"></i> Projeto Privado</span>
-          </div>
-          <h3 class="project-title">Bot Auxiliar Relíquias</h3>
-          <p class="project-subtitle">Esteira Editorial Multi-Agente com OpenBot, Canva e Notion</p>
-          <p class="project-desc">
-            Base documental e operacional que coordena <strong>4 agentes especializados</strong> (curadoria guiada, montagem no
-            Canva em formato <code>4:5</code>, legenda/catalogação no Notion e revisão) para reduzir retrabalho na produção de
-            conteúdo do projeto <em>Relíquias Itaboraí</em>. Inclui validação estrutural automática dos documentos e busca de
-            segredos (<code>gitleaks</code>) no GitHub Actions.
-          </p>
-          <div class="project-tags">
-            <span class="tag--qa">OpenBot Multi-Agente</span>
-            <span class="tag--qa">MCP (Canva & Notion)</span>
-            <span>CI/CD & Gitleaks</span>
-            <span>Automação Editorial</span>
-          </div>
-        </article>
-
 
       </div>
     </div>
