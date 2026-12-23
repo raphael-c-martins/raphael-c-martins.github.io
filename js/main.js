@@ -174,11 +174,32 @@ function initExpandableDuties() {
   });
 }
 
-/* ── EXPANDABLE PROJECT DESCRIPTIONS (Mobile Clamping) ── */
+/* ── EXPANDABLE PROJECT DESCRIPTIONS (Mobile + Full Details) ─ */
 function initExpandableProjectDescriptions() {
-  const descriptions = document.querySelectorAll('.project-card .project-desc');
+  // Painéis de detalhes técnicos nos cards full-width (Suíte & Actum)
+  document.querySelectorAll('.project-details-btn').forEach((btn) => {
+    if (btn.dataset.bound === '1') return;
+    btn.dataset.bound = '1';
+    const card = btn.closest('.project-card');
+    const panel = card?.querySelector('.project-details-extra');
+    if (!panel) return;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = panel.hasAttribute('hidden');
+      if (willOpen) {
+        panel.removeAttribute('hidden');
+      } else {
+        panel.setAttribute('hidden', '');
+      }
+      btn.setAttribute('aria-expanded', String(willOpen));
+      btn.querySelector('span').textContent = willOpen ? 'Ocultar detalhes técnicos' : 'Ver detalhes técnicos';
+    });
+  });
+
+  // Clamping discreto apenas no mobile para descrições longas
+  const descriptions = document.querySelectorAll('.project-card:not(.project-card--full) .project-desc');
   descriptions.forEach(desc => {
-    if (desc.textContent.trim().length > 130 && !desc.nextElementSibling?.classList?.contains('project-desc-toggle')) {
+    if (desc.textContent.trim().length > 220 && !desc.nextElementSibling?.classList?.contains('project-desc-toggle')) {
       desc.classList.add('is-clampable');
 
       const toggleBtn = document.createElement('button');
@@ -186,15 +207,15 @@ function initExpandableProjectDescriptions() {
       toggleBtn.className = 'project-desc-toggle';
       toggleBtn.setAttribute('aria-expanded', 'false');
       toggleBtn.innerHTML = `
-        <span>Ler detalhes</span>
+        <span>Ver mais</span>
         <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
       `;
 
       toggleBtn.addEventListener('click', (e) => {
         e.stopPropagation();
         const isExpanded = desc.classList.toggle('is-expanded');
-        toggleBtn.setAttribute('aria-expanded', isExpanded);
-        toggleBtn.querySelector('span').textContent = isExpanded ? 'Recolher detalhes' : 'Ler detalhes';
+        toggleBtn.setAttribute('aria-expanded', String(isExpanded));
+        toggleBtn.querySelector('span').textContent = isExpanded ? 'Ver menos' : 'Ver mais';
       });
 
       desc.parentNode.insertBefore(toggleBtn, desc.nextSibling);
@@ -436,6 +457,10 @@ filterButtons.forEach(btn => {
     btn.classList.add('active');
 
     const filter = btn.getAttribute('data-filter');
+    const projectsGridEl = document.getElementById('projects-grid');
+    if (projectsGridEl) {
+      projectsGridEl.classList.toggle('is-filtered', filter !== 'all');
+    }
     const moreWrap = document.getElementById('mobile-projects-more-wrap');
 
     projectCards.forEach(card => {
